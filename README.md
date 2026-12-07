@@ -1,120 +1,41 @@
-
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Vyom Gupta — Developer"/>
+<img src="assets/hero/hero.gif" width="100%" alt="VYOM — The Forbidden Archive. A digital universe by Vyom Gupta."/>
+
+<img src="assets/sections/marquee.svg" width="100%" alt="Software engineering, full-stack development, backend engineering, artificial intelligence, machine learning, computer vision"/>
+
+<img src="assets/sections/preface.svg" width="100%" alt="Preface: Vyom Gupta, student at Scaler School of Technology. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision."/>
+
+<img src="assets/sections/divider-a.svg" width="100%" alt=""/>
+
+<img src="assets/sections/h-exhibits.svg" width="100%" alt="01 — The Exhibits"/>
+
+<img src="assets/sections/plate-1-aarogya.svg" width="100%" alt="Exhibit 01, Aarogya Key: privacy-preserving healthcare data protection — anonymization, pseudonymization and protection against re-identification."/>
+
+<img src="assets/sections/plate-2-attendx.svg" width="100%" alt="Exhibit 02, AttendX: hostel attendance with college authentication, Wi-Fi verification, geofencing and face-based identity verification."/>
+
+<img src="assets/sections/plate-3-devconnect.svg" width="100%" alt="Exhibit 03, DevConnect: a developer networking platform built while exploring Java, Spring Boot and PostgreSQL."/>
+
+<img src="assets/sections/plate-4-railways.svg" width="100%" alt="Exhibit 04, Indian Railways AI: an exploration into intelligent train tracking inspired by flight tracking platforms."/>
+
+<img src="assets/sections/divider-b.svg" width="100%" alt=""/>
+
+<img src="assets/sections/h-constellation.svg" width="100%" alt="02 — The Constellation"/>
+
+<img src="assets/sections/constellation.svg" width="100%" alt="Technologies: Java, JavaScript, Python, React, Spring Boot, Node.js, Express, MongoDB, PostgreSQL, MySQL, HTML, CSS, GSAP, Git, GitHub."/>
+
+<img src="assets/sections/divider-a.svg" width="100%" alt=""/>
+
+<img src="assets/sections/h-ledger.svg" width="100%" alt="03 — The Ledger"/>
+
+<img src="assets/stats/contributions.svg" width="100%" alt="Public contribution calendar for the last year"/>
+
+<img src="assets/stats/languages.svg" width="49%" alt="Primary language per repository"/> <img src="assets/stats/streak.svg" width="49%" alt="Contribution streak"/>
+
+<img src="assets/sections/footer.svg" width="100%" alt="The archive remains open."/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=1800&pause=600&color=D8FF42&center=true&vCenter=true&width=750&lines=BUILDING+BEYOND+THE+OBVIOUS.;CODE.+CREATE.+EXPERIMENT.;TURNING+IDEAS+INTO+REALITY.;ALWAYS+BUILDING.+ALWAYS+LEARNING." />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-090A0B?style=for-the-badge&logo=github&logoColor=D8FF42)](https://github.com/Vyom-404)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-090A0B?style=for-the-badge&logo=linkedin&logoColor=D8FF42)](https://www.linkedin.com/in/vyom-gupta-448bb5321/)
-
-</div>
-
----
-
-## 01 / THE PERSON BEHIND THE CODE
-
-Hey, I'm **Vyom Gupta**.
-
-Computer Science student at **Scaler School of Technology**, interested in building software that solves real problems.
-
-I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products.
-
-- Software engineering and backend development.
-- Full-stack application development.
-- Artificial intelligence and machine learning.
-- Computer vision and real-world experimentation.
-
-```text
-CURRENT STATUS    BUILDING
-CURRENT FOCUS     SOFTWARE ENGINEERING
-EXPLORING         AI / ML
-MINDSET           LEARN → BUILD → BREAK → REPEAT
-```
-
----
-
-## 02 / THE TECH STACK
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,js,python,react,spring,nodejs,express,mongodb,postgres,mysql,html,css,gsap,git,github,vscode,postman&perline=9&theme=dark" />
-
-</div>
-
----
-
-## 03 / SELECTED WORKS
-
-*Ideas are easy. Building them is the interesting part.*
-
-### 01 — AAROGYA KEY
-
-**Privacy-preserving healthcare data protection**
-
-Exploring secure healthcare data handling, anonymization, pseudonymization and protection against re-identification.
-
-`PYTHON` `PRIVACY ENGINEERING` `DATA SECURITY`
-
----
-
-### 02 — ATTENDX
-
-**Smarter hostel attendance**
-
-A hostel attendance application combining college authentication, hostel Wi-Fi verification, geofencing and face-based identity verification.
-
-`REACT NATIVE` `PYTHON` `COMPUTER VISION`
-
----
-
-### 03 — DEVCONNECT
-
-**A platform for developers**
-
-Working on a developer networking platform while exploring backend engineering and Spring Boot.
-
-`JAVA` `SPRING BOOT` `POSTGRESQL`
-
----
-
-## 04 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Vyom-404&show_icons=true&hide_border=true&bg_color=090A0B&title_color=D8FF42&icon_color=FF704D&text_color=E5E5E5&rank_icon=github" />
-
-<br/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=Vyom-404&hide_border=true&background=090A0B&ring=D8FF42&fire=FF704D&currStreakLabel=D8FF42&sideLabels=E5E5E5&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" />
-
-</div>
-
----
-
-## 05 / CURRENTLY IN THE LAB
-
-```text
-[01] Spring Boot          → Backend Engineering
-[02] React + MERN         → Full Stack Development
-[03] Machine Learning     → Artificial Intelligence
-[04] Data Structures      → Problem Solving
-```
-
----
-
-<div align="center">
-
-## THE NEXT COMMIT IS ALWAYS AN EXPERIMENT.
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2500&pause=1000&color=FF704D&center=true&vCenter=true&width=500&lines=Stay+curious.;Keep+building.;Ship+something+interesting." />
-
-<br/>
-
-<sub>VYOM-404 / DESIGNED TO BUILD.</sub>
+<a href="https://github.com/Vyom-404"><img src="assets/sections/btn-github.svg" width="250" alt="GitHub"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vyom-gupta-448bb5321/"><img src="assets/sections/btn-linkedin.svg" width="250" alt="LinkedIn"/></a>
 
 </div>
