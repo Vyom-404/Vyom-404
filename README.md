@@ -136,7 +136,7 @@ Working on a developer networking platform with a focus on backend engineering a
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=D8FF42)](https://github.com/Vyom-404)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=D8FF42)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=D8FF42)](https://www.linkedin.com/in/vyom-gupta-448bb5321/)
 
 <br/>
 
