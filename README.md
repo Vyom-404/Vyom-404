@@ -1,149 +1,153 @@
- <div align="center">
+\<div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Vyom Gupta — Developer"/>
+\<img src="assets/orbit.svg" width="100%" alt="The Cosmic Archive — Vyom 404"/>
 
-<br/>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=1800&pause=500&color=D8FF42&center=true&vCenter=true&width=650&lines=I+BUILD+THINGS+THAT+SHOULD+EXIST.;CODE.+CREATE.+REPEAT.;CURIOUS+BY+DEFAULT.;STILL+LOADING...+ALWAYS+LEARNING." />
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=18&duration=2200&pause=700&color=D6B878&center=true&vCenter=true&width=750&lines=EXPLORING+THE+UNIVERSE+OF+CODE.;BUILDING+THINGS+THAT+MATTER.;ENGINEERING+MEETS+IMAGINATION.;THE+NEXT+IDEA+IS+ALWAYS+IN+ORBIT](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=600\&size=18\&duration=2200\&pause=700\&color=D6B878\&center=true\&vCenter=true\&width=750\&lines=EXPLORING+THE+UNIVERSE+OF+CODE.;BUILDING+THINGS+THAT+MATTER.;ENGINEERING+MEETS+IMAGINATION.;THE+NEXT+IDEA+IS+ALWAYS+IN+ORBIT)." />
 
-<br/>
+\<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Vyom--404-111111?style=flat-square&logo=github&logoColor=D8FF42)](https://github.com/Vyom-404)
-[![Profile Views](https://komarev.com/ghpvc/?username=Vyom-404&style=flat-square&color=202020&label=PROFILE+VIEWS)](https://github.com/Vyom-404)
+[GitHub](https://github.com/Vyom-404) · [LinkedIn](https://www.linkedin.com/in/vyom-gupta-448bb5321/)
 
-</div>
+\</div>
 
 ---
 
-## `01 — THE HUMAN BEHIND THE CODE`
+\<div align="center">
 
-Hey, I'm **Vyom Gupta**.
+### ✦ TRANSMISSION RECEIVED ✦
 
-Computer Science student at **Scaler School of Technology**. I like building things, breaking them, figuring out why they broke, and making them better.
+\</div>
 
-I'm interested in software engineering, full-stack development, backend systems and artificial intelligence.
+I'm **Vyom Gupta**, a Computer Science student at **Scaler School of Technology**.
+
+I see software development as exploration. Every new technology is another world to discover, every project another mission, and every bug another mystery to solve.
+
+My interests orbit around:
+
+- Software engineering and backend systems
+- Full-stack application development
+- Artificial intelligence and machine learning
+- Computer vision and experimentation
 
 ```text
-CURRENT STATUS  : BUILDING
-MINDSET         : ALWAYS CURIOUS
-FAVOURITE TOOL  : THE TERMINAL
-SPECIALITY      : TURNING IDEAS INTO CODE
+MISSION LOG
+
+ORIGIN       : SCALER SCHOOL OF TECHNOLOGY
+IDENTITY     : SOFTWARE DEVELOPER
+DESTINATION  : STILL UNDISCOVERED
+STATUS       : EXPLORING
+FUEL         : CURIOSITY
 ```
 
-- Building full-stack applications and backend systems.
-- Exploring AI/ML and computer vision.
-- Learning by experimenting with real-world projects.
-- Interested in engineering that solves actual problems.
+---
+
+\<div align="center">
+
+### ☀️ THE TECHNOLOGY CONSTELLATION
+
+*Tools and technologies in my orbit.*
+
+\<br/>
+
+\<img src="[https://skillicons.dev/icons?i=java,js,python,react,spring,nodejs,express,mongodb,postgres,mysql,html,css,gsap,git,github,vscode,postman&perline=9&theme=dark](https://skillicons.dev/icons?i=java,js,python,react,spring,nodejs,express,mongodb,postgres,mysql,html,css,gsap,git,github,vscode,postman\&perline=9\&theme=dark)"/>
+
+\</div>
 
 ---
 
-## `02 — MY ARSENAL`
+\<div align="center">
 
-**LANGUAGES**
+### 🪐 MISSIONS & DISCOVERIES
 
-![Java](https://img.shields.io/badge/Java-171717?style=for-the-badge&logo=openjdk&logoColor=D8FF42)
-![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=FFD43B)
-![SQL](https://img.shields.io/badge/SQL-171717?style=for-the-badge&logo=postgresql&logoColor=FF633E)
+*Some worlds I've been exploring.*
 
-**FRONTEND**
+\</div>
 
-![React](https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-171717?style=for-the-badge&logo=html5&logoColor=FF633E)
-![CSS3](https://img.shields.io/badge/CSS3-171717?style=for-the-badge&logo=css3&logoColor=D8FF42)
-![GSAP](https://img.shields.io/badge/GSAP-171717?style=for-the-badge&logo=greensock&logoColor=88CE02)
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**BACKEND & DATABASE**
+### 🌍 AAROGYA KEY
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-171717?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![Node.js](https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=6DB33F)
-![Express](https://img.shields.io/badge/Express-171717?style=for-the-badge&logo=express&logoColor=FFFFFF)
-![MongoDB](https://img.shields.io/badge/MongoDB-171717?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171717?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-
-**TOOLS**
-
-![Git](https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=FF633E)
-![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=D8FF42)
-![VS Code](https://img.shields.io/badge/VS_Code-171717?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Postman](https://img.shields.io/badge/Postman-171717?style=for-the-badge&logo=postman&logoColor=FF6C37)
-
----
-
-## `03 — SELECTED WORKS`
-
-Things I've built, experimented with and learned from.
-
-### ⚡ AAROGYA KEY
-
-**Privacy-preserving healthcare data protection**
+**Privacy-preserving healthcare data**
 
 Exploring secure healthcare data handling, anonymization, pseudonymization and protection against re-identification.
 
-`PYTHON` `PRIVACY ENGINEERING` `DATA SECURITY`
+`PYTHON` · `PRIVACY` · `SECURITY`
 
-### ◈ ATTENDX
+\</td> \<td width="50%" valign="top">
+
+### 🔴 ATTENDX
 
 **Smarter hostel attendance**
 
-A hostel attendance application concept combining college authentication, Wi-Fi verification, geofencing and face-based identity verification.
+A hostel attendance application combining college authentication, geofencing, Wi-Fi verification and face-based identity verification.
 
-`REACT NATIVE` `PYTHON` `COMPUTER VISION`
+`REACT NATIVE` · `PYTHON` · `COMPUTER VISION`
 
-### ⌘ DEVCONNECT
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🪐 DEVCONNECT
 
 **A platform for developers**
 
-Working on a developer networking platform with a focus on backend engineering and Spring Boot.
+Exploring developer networking and backend engineering with Java and Spring Boot.
 
-`JAVA` `SPRING BOOT` `POSTGRESQL`
+`JAVA` · `SPRING BOOT` · `POSTGRESQL`
 
+\</td> \<td width="50%" valign="top">
 
+### 🚀 INDIAN RAILWAYS AI
 
----
+**Train tracking, reimagined**
 
-## `04 — THE ACTIVITY GRAPH`
+Exploring an intelligent real-time train tracking experience inspired by flight tracking platforms.
 
-<div align="center">
+`PYTHON` · `MACHINE LEARNING` · `DATA`
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Vyom-404&show_icons=true&hide_border=true&bg_color=090909&title_color=D8FF42&icon_color=FF633E&text_color=E5E5E5&rank_icon=github"/>
-
-<br/>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vyom-404&layout=compact&hide_border=true&bg_color=090909&title_color=D8FF42&text_color=E5E5E5"/>
-
-<br/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=Vyom-404&hide_border=true&background=090909&ring=D8FF42&fire=FF633E&currStreakLabel=D8FF42&sideLabels=E5E5E5&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-
-</div>
+\</td> \</tr> \</table>
 
 ---
 
-## `05 — CURRENTLY IN THE LAB`
+\<div align="center">
 
-```text
-[01] Backend Engineering       → Spring Boot
-[02] Full Stack Development    → React + MERN
-[03] Artificial Intelligence  → ML / Deep Learning
-[04] Problem Solving           → Data Structures & Algorithms
-```
+### 🌌 SIGNALS FROM THE OBSERVATORY
+
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api?username=Vyom-404&show_icons=true&hide_border=true&bg_color=05070C&title_color=D6B878&icon_color=C56B4A&text_color=E9E7DF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Vyom-404\&show_icons=true\&hide_border=true\&bg_color=05070C\&title_color=D6B878\&icon_color=C56B4A\&text_color=E9E7DF\&rank_icon=github)"/>
+
+\<br/>
+
+\<img width="100%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vyom-404&layout=compact&hide_border=true&bg_color=05070C&title_color=D6B878&text_color=E9E7DF](https://github-readme-stats.vercel.app/api/top-langs/?username=Vyom-404\&layout=compact\&hide_border=true\&bg_color=05070C\&title_color=D6B878\&text_color=E9E7DF)"/>
+
+\<br/>
+
+\<img width="100%" src="[https://streak-stats.demolab.com?user=Vyom-404&hide_border=true&background=05070C&ring=D6B878&fire=C56B4A&currStreakLabel=D6B878&sideLabels=E9E7DF&dates=8995A7&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=Vyom-404\&hide_border=true\&background=05070C\&ring=D6B878\&fire=C56B4A\&currStreakLabel=D6B878\&sideLabels=E9E7DF\&dates=8995A7\&currStreakNum=FFFFFF\&sideNums=FFFFFF)"/>
+
+\</div>
 
 ---
 
-## `06 — FIND ME ON THE INTERNET`
+\<div align="center">
 
-<div align="center">
+### ✨ THE COSMIC TRAIL
 
-[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=D8FF42)](https://github.com/Vyom-404)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=D8FF42)](https://www.linkedin.com/in/vyom-gupta-448bb5321/)
+*Every contribution leaves a trace.*
 
-<br/>
+\<img src="[https://raw.githubusercontent.com/Vyom-404/Vyom-404/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Vyom-404/Vyom-404/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated contribution snake"/>
 
-**GOOD IDEAS DESERVE TO BE BUILT.**
+---
 
-<sub>© 2026 VYOM GUPTA · MADE WITH CURIOSITY & TOO MUCH COFFEE.</sub>
+### THE UNIVERSE IS TOO BIG TO STOP EXPLORING.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:D8FF42,100:FF633E&height=100&section=footer" width="100%"/>
+**Keep building. Keep discovering.**
 
-</div>
+\<sub>VYOM-404 · TRANSMISSION ENDS.\</sub>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:05070C,50:77618F,100\:D6B878&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:05070C,50:77618F,100\:D6B878\&height=120\&section=footer)" width="100%"/>
+
+\</div>

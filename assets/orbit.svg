@@ -1,0 +1,132 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390">
+<defs>
+  <radialGradient id="space">
+    <stop stop-color="#171724"/>
+    <stop offset="1" stop-color="#05070C"/>
+  </radialGradient>
+  <radialGradient id="sun">
+    <stop stop-color="#FFF4C9"/>
+    <stop offset=".35" stop-color="#E8BD68"/>
+    <stop offset="1" stop-color="#B86D35"/>
+  </radialGradient>
+  <radialGradient id="earth">
+    <stop stop-color="#8DBEAD"/>
+    <stop offset="1" stop-color="#244D68"/>
+  </radialGradient>
+  <radialGradient id="jupiter">
+    <stop stop-color="#F1D5AC"/>
+    <stop offset=".6" stop-color="#B9825E"/>
+    <stop offset="1" stop-color="#704A42"/>
+  </radialGradient>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="13"/>
+  </filter>
+  <clipPath id="frame">
+    <rect width="1200" height="390" rx="18"/>
+  </clipPath>
+</defs>
+
+<g clip-path="url(#frame)">
+<rect width="1200" height="390" fill="url(#space)"/>
+
+<!-- Stars -->
+<g fill="#F8EEDB">
+<circle cx="80" cy="55" r="1.5"/>
+<circle cx="180" cy="130" r="1"/>
+<circle cx="290" cy="40" r="1.5"/>
+<circle cx="420" cy="90" r="1"/>
+<circle cx="520" cy="35" r="1.5"/>
+<circle cx="700" cy="70" r="1"/>
+<circle cx="820" cy="40" r="1.5"/>
+<circle cx="1000" cy="100" r="1"/>
+<circle cx="1130" cy="45" r="1.5"/>
+<circle cx="1080" cy="290" r="1"/>
+<circle cx="940" cy="340" r="1.5"/>
+<circle cx="120" cy="320" r="1"/>
+<circle cx="340" cy="290" r="1.5"/>
+<circle cx="610" cy="350" r="1"/>
+<circle cx="740" cy="320" r="1.5"/>
+<circle cx="1140" cy="180" r="1"/>
+</g>
+
+<g fill="#E8BD68">
+<circle cx="180" cy="130" r="2">
+<animate attributeName="opacity" values=".15;1;.15" dur="2.4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="820" cy="40" r="2">
+<animate attributeName="opacity" values="1;.15;1" dur="3s" repeatCount="indefinite"/>
+</circle>
+<circle cx="940" cy="340" r="2">
+<animate attributeName="opacity" values=".1;1;.1" dur="2s" repeatCount="indefinite"/>
+</circle>
+</g>
+
+<!-- Header -->
+<text x="65" y="58" fill="#D6B878" font-size="12" font-family="monospace" letter-spacing="5">THE COSMIC ARCHIVE</text>
+<text x="1135" y="58" fill="#8995A7" font-size="11" font-family="monospace" text-anchor="end">SECTOR 404 / EARTH</text>
+
+<!-- Orbit paths -->
+<g fill="none" stroke="#D6B878" stroke-opacity=".2" stroke-dasharray="3 7">
+<ellipse cx="600" cy="205" rx="85" ry="35"/>
+<ellipse cx="600" cy="205" rx="145" ry="60"/>
+<ellipse cx="600" cy="205" rx="205" ry="85"/>
+<ellipse cx="600" cy="205" rx="275" ry="112"/>
+<ellipse cx="600" cy="205" rx="350" ry="145"/>
+</g>
+
+<!-- Sun -->
+<circle cx="600" cy="205" r="65" fill="#E8BD68" opacity=".15" filter="url(#glow)">
+<animate attributeName="r" values="58;75;58" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="600" cy="205" r="39" fill="url(#sun)">
+<animate attributeName="r" values="37;41;37" dur="4s" repeatCount="indefinite"/>
+</circle>
+
+<!-- Mercury -->
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0 600 205" to="360 600 205" dur="5s" repeatCount="indefinite"/>
+<circle cx="685" cy="205" r="5" fill="#B5A69A"/>
+</g>
+
+<!-- Venus -->
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0 600 205" to="360 600 205" dur="9s" repeatCount="indefinite"/>
+<circle cx="745" cy="205" r="9" fill="#D8A76C"/>
+</g>
+
+<!-- Earth -->
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0 600 205" to="360 600 205" dur="14s" repeatCount="indefinite"/>
+<circle cx="805" cy="205" r="11" fill="url(#earth)"/>
+<path d="M800 198l5 -3 5 5 -3 4 -5 -1z" fill="#8BBE8A"/>
+</g>
+
+<!-- Mars -->
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0 600 205" to="360 600 205" dur="19s" repeatCount="indefinite"/>
+<circle cx="875" cy="205" r="8" fill="#C56B4A"/>
+</g>
+
+<!-- Jupiter -->
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0 600 205" to="360 600 205" dur="27s" repeatCount="indefinite"/>
+<circle cx="950" cy="205" r="22" fill="url(#jupiter)"/>
+<path d="M929 199 Q950 190 971 199 M929 208 Q950 217 971 208" stroke="#704A42" stroke-width="3" fill="none"/>
+</g>
+
+<!-- Saturn -->
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0 600 205" to="360 600 205" dur="36s" repeatCount="indefinite"/>
+<ellipse cx="1035" cy="205" rx="26" ry="9" fill="none" stroke="#D6B878" stroke-width="5" transform="rotate(-20 1035 205)"/>
+<circle cx="1035" cy="205" r="14" fill="#D9BB82"/>
+</g>
+
+<!-- Decorative information -->
+<text x="65" y="320" fill="#D6B878" font-family="monospace" font-size="13" letter-spacing="3">EXPLORING THE UNKNOWN.</text>
+<text x="65" y="345" fill="#8995A7" font-family="monospace" font-size="10" letter-spacing="2">CODE / CREATE / DISCOVER / REPEAT</text>
+
+<text x="1135" y="320" fill="#D6B878" font-family="monospace" font-size="12" text-anchor="end">MISSION 404</text>
+<text x="1135" y="345" fill="#8995A7" font-family="monospace" font-size="10" text-anchor="end">ALWAYS IN ORBIT</text>
+</g>
+</svg>
