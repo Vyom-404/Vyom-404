@@ -1,120 +1,107 @@
-
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Vyom Gupta — Developer"/>
+<img src="assets/motion/signal-engine.gif" width="100%" alt="Vyom Gupta — In Motion. An animated mechanical signal instrument rotates beside oversized typography." />
 
-<br/>
+<sub>SOFTWARE &nbsp; / &nbsp; SYSTEMS &nbsp; / &nbsp; MACHINE INTELLIGENCE</sub>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=1800&pause=600&color=D8FF42&center=true&vCenter=true&width=750&lines=BUILDING+BEYOND+THE+OBVIOUS.;CODE.+CREATE.+EXPERIMENT.;TURNING+IDEAS+INTO+REALITY.;ALWAYS+BUILDING.+ALWAYS+LEARNING." />
+<br/><br/>
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-090A0B?style=for-the-badge&logo=github&logoColor=D8FF42)](https://github.com/Vyom-404)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-090A0B?style=for-the-badge&logo=linkedin&logoColor=D8FF42)](https://www.linkedin.com/in/vyom-gupta-448bb5321/)
+[GitHub ↗](https://github.com/Vyom-404) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/vyom-gupta-448bb5321/)
 
 </div>
 
 ---
 
-## 01 / THE PERSON BEHIND THE CODE
+## 01 — THE BUILDER
 
-Hey, I'm **Vyom Gupta**.
+# Vyom Gupta
 
-Computer Science student at **Scaler School of Technology**, interested in building software that solves real problems.
+Computer science student at **Scaler School of Technology**. Interested in software engineering, full-stack and backend development, artificial intelligence, machine learning and computer vision.
 
-I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products.
-
-- Software engineering and backend development.
-- Full-stack application development.
-- Artificial intelligence and machine learning.
-- Computer vision and real-world experimentation.
-
-```text
-CURRENT STATUS    BUILDING
-CURRENT FOCUS     SOFTWARE ENGINEERING
-EXPLORING         AI / ML
-MINDSET           LEARN → BUILD → BREAK → REPEAT
-```
+<sub>LEARN BY MAKING &nbsp; · &nbsp; FOLLOW THE SYSTEM &nbsp; · &nbsp; KEEP ITERATING</sub>
 
 ---
 
-## 02 / THE TECH STACK
+## 02 — WORK IN PROGRESS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/motion/aarogya-key.svg" width="100%" alt="A privacy shield and data pattern for Aarogya Key" />
+<h3>01 &nbsp; / &nbsp; AAROGYA KEY</h3>
+<p><strong>Health data, with identity protected.</strong></p>
+<p>Privacy-preserving healthcare data protection, anonymization, pseudonymization and protection against re-identification.</p>
+<sub>HEALTH DATA &nbsp; · &nbsp; PRIVACY</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/motion/attendx.svg" width="100%" alt="Location pin, access record and identity scan for AttendX" />
+<h3>02 &nbsp; / &nbsp; ATTENDX</h3>
+<p><strong>Presence verified across multiple signals.</strong></p>
+<p>A hostel attendance application involving college authentication, Wi-Fi verification, geofencing and face-based identity verification.</p>
+<sub>ATTENDANCE &nbsp; · &nbsp; LOCATION &nbsp; · &nbsp; IDENTITY</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/motion/devconnect.svg" width="100%" alt="A connected network of people for DevConnect" />
+<h3>03 &nbsp; / &nbsp; DEVCONNECT</h3>
+<p><strong>A network for people who build.</strong></p>
+<p>A developer networking platform, built while exploring Java, Spring Boot and PostgreSQL.</p>
+<sub>NETWORKS &nbsp; · &nbsp; BACKEND</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/motion/railways-ai.svg" width="100%" alt="A train moving along a tracked signal path for Indian Railways AI" />
+<h3>04 &nbsp; / &nbsp; INDIAN RAILWAYS AI</h3>
+<p><strong>Intelligent tracking, on a different kind of journey.</strong></p>
+<p>An exploration into intelligent train tracking inspired by flight tracking platforms.</p>
+<sub>RAIL &nbsp; · &nbsp; INTELLIGENT TRACKING</sub>
+</td>
+</tr>
+</table>
+
+---
+
+## 03 — THE TOOLKIT
+
+<sub>A WORKING INDEX, NOT A BADGE WALL</sub>
+
+| DOMAIN | TOOLS |
+|:--|:--|
+| **Languages** | Java · JavaScript · Python · HTML · CSS |
+| **Frontend & motion** | React · GSAP |
+| **Backend** | Spring Boot · Node.js · Express |
+| **Data** | MongoDB · PostgreSQL · MySQL |
+| **Version control** | Git · GitHub |
+
+---
+
+## 04 — REPOSITORY PULSE
+
+<sub>Live visualizations from public GitHub activity. These cards load from their respective stats services.</sub>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,python,react,spring,nodejs,express,mongodb,postgres,mysql,html,css,gsap,git,github,vscode,postman&perline=9&theme=dark" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vyom-404&amp;layout=compact&amp;hide_border=true&amp;bg_color=171817&amp;title_color=C7AD78&amp;text_color=EEE7D9&amp;icon_color=718475" height="165" alt="Language distribution across public GitHub repositories" />
+<img src="https://streak-stats.demolab.com?user=Vyom-404&amp;hide_border=true&amp;background=171817&amp;ring=C7AD78&amp;fire=C5543C&amp;currStreakLabel=718475&amp;sideLabels=EEE7D9&amp;dates=AAA69A&amp;currStreakNum=EEE7D9&amp;sideNums=EEE7D9" height="165" alt="GitHub contribution streak" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vyom-404&amp;bg_color=171817&amp;color=EEE7D9&amp;line=718475&amp;point=C7AD78&amp;area=true&amp;area_color=718475&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
 ---
 
-## 03 / SELECTED WORKS
-
-*Ideas are easy. Building them is the interesting part.*
-
-### 01 — AAROGYA KEY
-
-**Privacy-preserving healthcare data protection**
-
-Exploring secure healthcare data handling, anonymization, pseudonymization and protection against re-identification.
-
-`PYTHON` `PRIVACY ENGINEERING` `DATA SECURITY`
-
----
-
-### 02 — ATTENDX
-
-**Smarter hostel attendance**
-
-A hostel attendance application combining college authentication, hostel Wi-Fi verification, geofencing and face-based identity verification.
-
-`REACT NATIVE` `PYTHON` `COMPUTER VISION`
-
----
-
-### 03 — DEVCONNECT
-
-**A platform for developers**
-
-Working on a developer networking platform while exploring backend engineering and Spring Boot.
-
-`JAVA` `SPRING BOOT` `POSTGRESQL`
-
----
-
-## 04 / GITHUB ACTIVITY
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Vyom-404&show_icons=true&hide_border=true&bg_color=090A0B&title_color=D8FF42&icon_color=FF704D&text_color=E5E5E5&rank_icon=github" />
+<img src="assets/motion/closing.svg" width="100%" alt="Nothing stays still — an open system in motion" />
+
+<sub>KEEP THE SIGNAL MOVING &nbsp; / &nbsp; [GITHUB](https://github.com/Vyom-404) &nbsp; · &nbsp; [LINKEDIN](https://www.linkedin.com/in/vyom-gupta-448bb5321/)</sub>
 
 <br/>
 
-<img width="100%" src="https://streak-stats.demolab.com?user=Vyom-404&hide_border=true&background=090A0B&ring=D8FF42&fire=FF704D&currStreakLabel=D8FF42&sideLabels=E5E5E5&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF" />
-
-</div>
-
----
-
-## 05 / CURRENTLY IN THE LAB
-
-```text
-[01] Spring Boot          → Backend Engineering
-[02] React + MERN         → Full Stack Development
-[03] Machine Learning     → Artificial Intelligence
-[04] Data Structures      → Problem Solving
-```
-
----
-
-<div align="center">
-
-## THE NEXT COMMIT IS ALWAYS AN EXPERIMENT.
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=14&duration=2500&pause=1000&color=FF704D&center=true&vCenter=true&width=500&lines=Stay+curious.;Keep+building.;Ship+something+interesting." />
-
-<br/>
-
-<sub>VYOM-404 / DESIGNED TO BUILD.</sub>
+<sub>VYOM GUPTA &nbsp; — &nbsp; 404</sub>
 
 </div>
