@@ -1,24 +1,24 @@
-\<div align="center">
+<div align="center">
 
-\<img src="assets/orbit.svg" width="100%" alt="The Cosmic Archive — Vyom 404"/>
+<img src="assets/orbit.svg" width="100%" alt="The Cosmic Archive — Vyom 404"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=18&duration=2200&pause=700&color=D6B878&center=true&vCenter=true&width=750&lines=EXPLORING+THE+UNIVERSE+OF+CODE.;BUILDING+THINGS+THAT+MATTER.;ENGINEERING+MEETS+IMAGINATION.;THE+NEXT+IDEA+IS+ALWAYS+IN+ORBIT](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=600\&size=18\&duration=2200\&pause=700\&color=D6B878\&center=true\&vCenter=true\&width=750\&lines=EXPLORING+THE+UNIVERSE+OF+CODE.;BUILDING+THINGS+THAT+MATTER.;ENGINEERING+MEETS+IMAGINATION.;THE+NEXT+IDEA+IS+ALWAYS+IN+ORBIT)." />
+<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=18&duration=2200&pause=700&color=D6B878&center=true&vCenter=true&width=750&lines=EXPLORING+THE+UNIVERSE+OF+CODE.;BUILDING+THINGS+THAT+MATTER.;ENGINEERING+MEETS+IMAGINATION.;THE+NEXT+IDEA+IS+ALWAYS+IN+ORBIT](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=600\&size=18\&duration=2200\&pause=700\&color=D6B878\&center=true\&vCenter=true\&width=750\&lines=EXPLORING+THE+UNIVERSE+OF+CODE.;BUILDING+THINGS+THAT+MATTER.;ENGINEERING+MEETS+IMAGINATION.;THE+NEXT+IDEA+IS+ALWAYS+IN+ORBIT)." />
 
-\<br/>
+<br/>
 
 [GitHub](https://github.com/Vyom-404) · [LinkedIn](https://www.linkedin.com/in/vyom-gupta-448bb5321/)
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ✦ TRANSMISSION RECEIVED ✦
 
-\</div>
+</div>
 
 I'm **Vyom Gupta**, a Computer Science student at **Scaler School of Technology**.
 
@@ -43,7 +43,7 @@ FUEL         : CURIOSITY
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ☀️ THE TECHNOLOGY CONSTELLATION
 
@@ -51,23 +51,23 @@ FUEL         : CURIOSITY
 
 \<br/>
 
-\<img src="[https://skillicons.dev/icons?i=java,js,python,react,spring,nodejs,express,mongodb,postgres,mysql,html,css,gsap,git,github,vscode,postman&perline=9&theme=dark](https://skillicons.dev/icons?i=java,js,python,react,spring,nodejs,express,mongodb,postgres,mysql,html,css,gsap,git,github,vscode,postman\&perline=9\&theme=dark)"/>
+<img src="[https://skillicons.dev/icons?i=java,js,python,react,spring,nodejs,express,mongodb,postgres,mysql,html,css,gsap,git,github,vscode,postman&perline=9&theme=dark](https://skillicons.dev/icons?i=java,js,python,react,spring,nodejs,express,mongodb,postgres,mysql,html,css,gsap,git,github,vscode,postman\&perline=9\&theme=dark)"/>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 🪐 MISSIONS & DISCOVERIES
 
 *Some worlds I've been exploring.*
 
-\</div>
+</div>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌍 AAROGYA KEY
 
@@ -77,7 +77,7 @@ Exploring secure healthcare data handling, anonymization, pseudonymization and p
 
 `PYTHON` · `PRIVACY` · `SECURITY`
 
-\</td> \<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ### 🔴 ATTENDX
 
@@ -87,10 +87,10 @@ A hostel attendance application combining college authentication, geofencing, Wi
 
 `REACT NATIVE` · `PYTHON` · `COMPUTER VISION`
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🪐 DEVCONNECT
 
@@ -100,45 +100,33 @@ Exploring developer networking and backend engineering with Java and Spring Boot
 
 `JAVA` · `SPRING BOOT` · `POSTGRESQL`
 
-\</td> \<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
-### 🚀 INDIAN RAILWAYS AI
-
-**Train tracking, reimagined**
-
-Exploring an intelligent real-time train tracking experience inspired by flight tracking platforms.
-
-`PYTHON` · `MACHINE LEARNING` · `DATA`
-
-\</td> \</tr> \</table>
-
----
-
-\<div align="center">
+<div align="center">
 
 ### 🌌 SIGNALS FROM THE OBSERVATORY
 
-\<img width="100%" src="[https://github-readme-stats.vercel.app/api?username=Vyom-404&show_icons=true&hide_border=true&bg_color=05070C&title_color=D6B878&icon_color=C56B4A&text_color=E9E7DF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Vyom-404\&show_icons=true\&hide_border=true\&bg_color=05070C\&title_color=D6B878\&icon_color=C56B4A\&text_color=E9E7DF\&rank_icon=github)"/>
+<img width="100%" src="[https://github-readme-stats.vercel.app/api?username=Vyom-404&show_icons=true&hide_border=true&bg_color=05070C&title_color=D6B878&icon_color=C56B4A&text_color=E9E7DF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Vyom-404\&show_icons=true\&hide_border=true\&bg_color=05070C\&title_color=D6B878\&icon_color=C56B4A\&text_color=E9E7DF\&rank_icon=github)"/>
 
-\<br/>
+<br/>
 
-\<img width="100%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vyom-404&layout=compact&hide_border=true&bg_color=05070C&title_color=D6B878&text_color=E9E7DF](https://github-readme-stats.vercel.app/api/top-langs/?username=Vyom-404\&layout=compact\&hide_border=true\&bg_color=05070C\&title_color=D6B878\&text_color=E9E7DF)"/>
+<img width="100%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vyom-404&layout=compact&hide_border=true&bg_color=05070C&title_color=D6B878&text_color=E9E7DF](https://github-readme-stats.vercel.app/api/top-langs/?username=Vyom-404\&layout=compact\&hide_border=true\&bg_color=05070C\&title_color=D6B878\&text_color=E9E7DF)"/>
 
-\<br/>
+<br/>
 
-\<img width="100%" src="[https://streak-stats.demolab.com?user=Vyom-404&hide_border=true&background=05070C&ring=D6B878&fire=C56B4A&currStreakLabel=D6B878&sideLabels=E9E7DF&dates=8995A7&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=Vyom-404\&hide_border=true\&background=05070C\&ring=D6B878\&fire=C56B4A\&currStreakLabel=D6B878\&sideLabels=E9E7DF\&dates=8995A7\&currStreakNum=FFFFFF\&sideNums=FFFFFF)"/>
+<img width="100%" src="[https://streak-stats.demolab.com?user=Vyom-404&hide_border=true&background=05070C&ring=D6B878&fire=C56B4A&currStreakLabel=D6B878&sideLabels=E9E7DF&dates=8995A7&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=Vyom-404\&hide_border=true\&background=05070C\&ring=D6B878\&fire=C56B4A\&currStreakLabel=D6B878\&sideLabels=E9E7DF\&dates=8995A7\&currStreakNum=FFFFFF\&sideNums=FFFFFF)"/>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ✨ THE COSMIC TRAIL
 
 *Every contribution leaves a trace.*
 
-\<img src="[https://raw.githubusercontent.com/Vyom-404/Vyom-404/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Vyom-404/Vyom-404/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated contribution snake"/>
+<img src="[https://raw.githubusercontent.com/Vyom-404/Vyom-404/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Vyom-404/Vyom-404/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated contribution snake"/>
 
 ---
 
@@ -146,8 +134,8 @@ Exploring an intelligent real-time train tracking experience inspired by flight 
 
 **Keep building. Keep discovering.**
 
-\<sub>VYOM-404 · TRANSMISSION ENDS.\</sub>
+<sub>VYOM-404 · TRANSMISSION ENDS.</sub>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:05070C,50:77618F,100\:D6B878&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:05070C,50:77618F,100\:D6B878\&height=120\&section=footer)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:05070C,50:77618F,100\:D6B878&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:05070C,50:77618F,100\:D6B878\&height=120\&section=footer)" width="100%"/>
 
-\</div>
+</div>
