@@ -98,7 +98,7 @@ Working on a developer networking platform with a focus on backend engineering a
 
 `JAVA` `SPRING BOOT` `POSTGRESQL`
 
-`PYTHON` `MACHINE LEARNING` `DATA`
+
 
 ---
 
