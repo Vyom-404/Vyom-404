@@ -1,0 +1,102 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#090A0B"/>
+    <stop offset=".55" stop-color="#151615"/>
+    <stop offset="1" stop-color="#090A0B"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#D8FF42"/>
+    <stop offset="1" stop-color="#8CA82C"/>
+  </linearGradient>
+  <radialGradient id="ambient">
+    <stop stop-color="#D8FF42" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#D8FF42" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+    <path d="M44 0H0V44" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+  </pattern>
+  <clipPath id="frame">
+    <rect width="1200" height="360" rx="18"/>
+  </clipPath>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="1200" height="360" fill="url(#background)"/>
+
+  <circle cx="950" cy="170" r="270" fill="url(#ambient)" filter="url(#glow)">
+    <animate attributeName="r" values="230;290;230" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect width="1200" height="360" fill="url(#grid)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;44 44" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Animated horizontal light -->
+  <rect x="-300" y="285" width="300" height="2" fill="url(#accent)">
+    <animate attributeName="x" values="-300;1300" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Decorative orbital system -->
+  <g transform="translate(940 160)">
+    <circle r="115" fill="none" stroke="#D8FF42" stroke-opacity=".16"/>
+    <circle r="82" fill="none" stroke="#D8FF42" stroke-opacity=".35" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <ellipse rx="160" ry="57" fill="none" stroke="#FF704D" stroke-opacity=".6" transform="rotate(-35)">
+      <animateTransform attributeName="transform" type="rotate" from="-35" to="325" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <circle cx="0" cy="0" r="35" fill="#D8FF42" opacity=".12" filter="url(#glow)">
+      <animate attributeName="r" values="28;42;28" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="13" fill="url(#accent)"/>
+
+    <circle cx="115" cy="0" r="5" fill="#FF704D">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="-82" r="4" fill="#D8FF42">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Floating particles -->
+  <g fill="#D8FF42">
+    <circle cx="750" cy="65" r="3">
+      <animate attributeName="cy" values="65;260;65" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".1;1;.1" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="300" r="2">
+      <animate attributeName="cy" values="300;80;300" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="80" r="3">
+      <animate attributeName="opacity" values="1;.1;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Main typography -->
+  <g font-family="monospace">
+    <text x="75" y="65" fill="#D8FF42" font-size="13" letter-spacing="5">VYOM-404 / DIGITAL ARCHIVE</text>
+
+    <text x="70" y="165" fill="#F1F1E9" font-size="78" font-weight="bold" letter-spacing="-5">BUILDING</text>
+    <text x="70" y="247" fill="url(#accent)" font-size="78" font-weight="bold" letter-spacing="-5">BEYOND.</text>
+
+    <text x="77" y="294" fill="#A2A39B" font-size="15" letter-spacing="2">SOFTWARE ENGINEERING / CREATIVE EXPERIMENTS</text>
+
+    <text x="77" y="328" fill="#FF704D" font-size="11" letter-spacing="3">CURIOSITY IS THE ONLY CONSTANT.</text>
+  </g>
+
+  <!-- Terminal indicator -->
+  <g>
+    <rect x="1110" y="316" width="9" height="16" rx="1" fill="#D8FF42">
+      <animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="1125" y="65" text-anchor="end" font-family="monospace" font-size="11" fill="#777777">SYSTEM ONLINE_</text>
+</g>
+</svg>
