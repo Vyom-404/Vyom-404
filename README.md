@@ -32,7 +32,40 @@
 
 <img src="assets/stats/languages.svg" width="49%" alt="Primary language per repository"/> <img src="assets/stats/streak.svg" width="49%" alt="Contribution streak"/>
 
-<a href="https://vyom-404.github.io/Vyom-404/game/"><img src="assets/sections/play.svg" width="100%" alt="Play The Descent — a runner game built from my real contribution calendar"/></a>
+<img src="assets/sections/h-dig.svg" width="100%" alt="04 — The Dig"/>
+
+<sub><b>Sixteen tiles = my last sixteen real weeks of commits.</b> Four hide the exhibits. Click a tile to dig: dust tiles tell you how HOT, WARM or COLD you are. The relics reshuffle every day.</sub>
+
+<table>
+<tr>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c00.svg" width="100%" alt="Sector A1: click to dig"/></summary><img src="assets/dig/o00.svg" width="100%" alt="Sector A1 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c01.svg" width="100%" alt="Sector A2: click to dig"/></summary><img src="assets/dig/o01.svg" width="100%" alt="Sector A2 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c02.svg" width="100%" alt="Sector A3: click to dig"/></summary><img src="assets/dig/o02.svg" width="100%" alt="Sector A3 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c03.svg" width="100%" alt="Sector A4: click to dig"/></summary><img src="assets/dig/o03.svg" width="100%" alt="Sector A4 result"/></details></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c04.svg" width="100%" alt="Sector B1: click to dig"/></summary><img src="assets/dig/o04.svg" width="100%" alt="Sector B1 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c05.svg" width="100%" alt="Sector B2: click to dig"/></summary><img src="assets/dig/o05.svg" width="100%" alt="Sector B2 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c06.svg" width="100%" alt="Sector B3: click to dig"/></summary><img src="assets/dig/o06.svg" width="100%" alt="Sector B3 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c07.svg" width="100%" alt="Sector B4: click to dig"/></summary><img src="assets/dig/o07.svg" width="100%" alt="Sector B4 result"/></details></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c08.svg" width="100%" alt="Sector C1: click to dig"/></summary><img src="assets/dig/o08.svg" width="100%" alt="Sector C1 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c09.svg" width="100%" alt="Sector C2: click to dig"/></summary><img src="assets/dig/o09.svg" width="100%" alt="Sector C2 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c10.svg" width="100%" alt="Sector C3: click to dig"/></summary><img src="assets/dig/o10.svg" width="100%" alt="Sector C3 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c11.svg" width="100%" alt="Sector C4: click to dig"/></summary><img src="assets/dig/o11.svg" width="100%" alt="Sector C4 result"/></details></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c12.svg" width="100%" alt="Sector D1: click to dig"/></summary><img src="assets/dig/o12.svg" width="100%" alt="Sector D1 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c13.svg" width="100%" alt="Sector D2: click to dig"/></summary><img src="assets/dig/o13.svg" width="100%" alt="Sector D2 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c14.svg" width="100%" alt="Sector D3: click to dig"/></summary><img src="assets/dig/o14.svg" width="100%" alt="Sector D3 result"/></details></td>
+<td width="25%" valign="top"><details><summary><img src="assets/dig/c15.svg" width="100%" alt="Sector D4: click to dig"/></summary><img src="assets/dig/o15.svg" width="100%" alt="Sector D4 result"/></details></td>
+</tr>
+</table>
+
+<details><summary><b>I found all four exhibits</b></summary>
+<img src="assets/dig/win.svg" width="240" alt="Archive complete"/>
+</details>
 
 <img src="assets/sections/footer.svg" width="100%" alt="The archive remains open."/>
 
