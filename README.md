@@ -32,6 +32,8 @@
 
 <img src="assets/stats/languages.svg" width="49%" alt="Primary language per repository"/> <img src="assets/stats/streak.svg" width="49%" alt="Contribution streak"/>
 
+<a href="https://vyom-404.github.io/Vyom-404/game/"><img src="assets/sections/play.svg" width="100%" alt="Play The Descent — a runner game built from my real contribution calendar"/></a>
+
 <img src="assets/sections/footer.svg" width="100%" alt="The archive remains open."/>
 
 <br/>
