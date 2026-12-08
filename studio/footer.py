@@ -16,7 +16,7 @@ def footer():
          f'<circle cx="{cx}" cy="{cy}" r="116" fill="none" stroke="{BONE}" stroke-width="1" opacity=".5"><animate attributeName="r" values="116;150" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0" dur="4s" repeatCount="indefinite"/></circle>')
     for r_, dur, col, s_ in [(170, 23, VERDIGRIS, 4), (208, 37, BONE, 3), (140, 15, BRASS, 3.4)]:
         b += f'<g><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="{dur}s" repeatCount="indefinite"/><circle cx="{cx+r_}" cy="{cy}" r="{s_}" fill="{col}"/></g>'
-    b += label("§ 04 — end of transmission", 56, 56, CINNABAR) + label("vyom gupta / the forbidden archive", 944, 56, BONE_DIM, anchor="end")
+    b += label("§ 05 — end of transmission", 56, 56, CINNABAR) + label("vyom gupta / the forbidden archive", 944, 56, BONE_DIM, anchor="end")
     b += T("the", SERIF_I, 44, 56, 190, BONE_DIM)
     b += T("ARCHIVE", ANTON, 168, 50, 340, BONE, 4)
     b += T("remains open.", SERIF_I, 96, 52, 440, CINNABAR)
