@@ -32,62 +32,1653 @@
 
 <img src="assets/stats/languages.svg" width="49%" alt="Primary language per repository"/> <img src="assets/stats/streak.svg" width="49%" alt="Contribution streak"/>
 
-<img src="assets/sections/h-game.svg" width="100%" alt="04 — The Lost Wing"/>
+<img src="assets/sections/h-game.svg" width="100%" alt="04 — The Gates"/>
 
-<sub><b>Five rooms. Five riddles.</b> Click the answer you think is right (each is tagged with its room). The right door opens the next room; the wrong ones are dead ends. Refresh the page to start over.</sub>
+<sub><b>Four rounds of simple maths, logic and code.</b> Pick a door, click the answer you think is right: correct opens the next round, wrong is a dead end. The questions are re-drawn and re-shuffled every couple of hours. Refresh the page to start over.</sub>
 
-<details><summary><b>ENTER THE LOST WING</b></summary>
-<img src="assets/game/room1.svg" width="100%" alt="Room I: The Hall of Keys. I have keys, but open no locks. I have space, but no room. You can enter, but never go outside."/>
-<details><summary><b>I · A</b> &nbsp;a keyboard</summary>
-<img src="assets/game/room2.svg" width="100%" alt="Next room"/>
-<details><summary><b>II · A</b> &nbsp;footsteps</summary>
-<img src="assets/game/room3.svg" width="100%" alt="Next room"/>
-<details><summary><b>III · A</b> &nbsp;an echo</summary>
-<img src="assets/game/dead3A.svg" width="520" alt="Dead end: Your answer echoes back. And back. And back."/>
+<!--GATES:START-->
+<details><summary><b>ENTER THE GATES</b></summary>
+<img src="assets/game/round1.svg" width="100%" alt="Round 1 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q1M.svg" width="100%" alt="What comes next?  2, 4, 8, 16, ..."/>
+<details><summary><b>A</b> &nbsp;30</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
 </details>
-<details><summary><b>III · B</b> &nbsp;a mirror</summary>
-<img src="assets/game/dead3B.svg" width="520" alt="Dead end: The mirror only shows a very confused face."/>
+<details><summary><b>B</b> &nbsp;32</summary>
+<img src="assets/game/e1M.svg" width="520" alt="Correct. Each number doubles, so 16 x 2 = 32."/>
+
+<img src="assets/game/round2.svg" width="100%" alt="Round 2 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q2M.svg" width="100%" alt="If x + 7 = 19, what is x?"/>
+<details><summary><b>A</b> &nbsp;12</summary>
+<img src="assets/game/e2M.svg" width="520" alt="Correct. 19 - 7 = 12."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
 </details>
-<details><summary><b>III · C</b> &nbsp;a loop</summary>
-<img src="assets/game/room4.svg" width="100%" alt="Next room"/>
-<details><summary><b>IV · A</b> &nbsp;a dream</summary>
-<img src="assets/game/dead4A.svg" width="520" alt="Dead end: The dream fades before you can write it down."/>
+<details><summary><b>B</b> &nbsp;7</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
 </details>
-<details><summary><b>IV · B</b> &nbsp;a map</summary>
-<img src="assets/game/room5.svg" width="100%" alt="Next room"/>
-<details><summary><b>V · A</b> &nbsp;a hole</summary>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
 <img src="assets/game/win.svg" width="100%" alt="You escaped."/>
 </details>
-<details><summary><b>V · B</b> &nbsp;a debt</summary>
-<img src="assets/game/dead5B.svg" width="520" alt="Dead end: The debt grows, but the door doesn't care."/>
 </details>
-<details><summary><b>V · C</b> &nbsp;a shadow</summary>
-<img src="assets/game/dead5C.svg" width="520" alt="Dead end: The shadow shrinks at noon. Not it."/>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
 </details>
 
 </details>
-<details><summary><b>IV · C</b> &nbsp;a painting</summary>
-<img src="assets/game/dead4C.svg" width="520" alt="Dead end: The painting has no cities, only brushstrokes."/>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;500</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
 </details>
 
 </details>
+<details><summary><b>B</b> &nbsp;6</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;0</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
 
 </details>
-<details><summary><b>II · B</b> &nbsp;coins</summary>
-<img src="assets/game/dead2B.svg" width="520" alt="Dead end: The coins ring out. A trapdoor opens beneath them. Wrong."/>
-</details>
-<details><summary><b>II · C</b> &nbsp;time</summary>
-<img src="assets/game/dead2C.svg" width="520" alt="Dead end: Time passes. The door does not care."/>
 </details>
 
 </details>
-<details><summary><b>I · B</b> &nbsp;a vault</summary>
-<img src="assets/game/dead1B.svg" width="520" alt="Dead end: The vault swings open on nothing but dust and a draft."/>
+<details><summary><b>B</b> &nbsp;11</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
 </details>
-<details><summary><b>I · C</b> &nbsp;a map</summary>
-<img src="assets/game/dead1C.svg" width="520" alt="Dead end: The map unfolds into a perfectly blank page."/>
+<details><summary><b>C</b> &nbsp;13</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
 </details>
 </details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q2L.svg" width="100%" alt="All cats are animals. Tom is a cat. So Tom is..."/>
+<details><summary><b>A</b> &nbsp;can&#x27;t tell</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;an animal</summary>
+<img src="assets/game/e2L.svg" width="520" alt="Correct. If all cats are animals, every cat, including Tom, is one."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;just 1</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;500</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;7</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;6</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;200</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;0</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;20</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;3</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;a dog</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q2C.svg" width="100%" alt="In most languages, arrays start counting at..."/>
+<details><summary><b>A</b> &nbsp;-1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;0</summary>
+<img src="assets/game/e2C.svg" width="520" alt="Correct. The first element sits at index 0."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;7</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;3</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;6</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;500</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;0</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;24</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q1L.svg" width="100%" alt="What comes next?  A, C, E, G, ..."/>
+<details><summary><b>A</b> &nbsp;I</summary>
+<img src="assets/game/e1L.svg" width="520" alt="Correct. Every other letter: A C E G I."/>
+
+<img src="assets/game/round2.svg" width="100%" alt="Round 2 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q2M.svg" width="100%" alt="If x + 7 = 19, what is x?"/>
+<details><summary><b>A</b> &nbsp;12</summary>
+<img src="assets/game/e2M.svg" width="520" alt="Correct. 19 - 7 = 12."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;7</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;6</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;0</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+
+</details>
+</details>
+
+</details>
+<details><summary><b>B</b> &nbsp;11</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;13</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q2L.svg" width="100%" alt="All cats are animals. Tom is a cat. So Tom is..."/>
+<details><summary><b>A</b> &nbsp;a dog</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;an animal</summary>
+<img src="assets/game/e2L.svg" width="520" alt="Correct. If all cats are animals, every cat, including Tom, is one."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;7</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;200</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>B</b> &nbsp;6</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;20</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;0</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;can&#x27;t tell</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q2C.svg" width="100%" alt="In most languages, arrays start counting at..."/>
+<details><summary><b>A</b> &nbsp;1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;-1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;0</summary>
+<img src="assets/game/e2C.svg" width="520" alt="Correct. The first element sits at index 0."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;7</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>B</b> &nbsp;6</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>B</b> &nbsp;3</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;0</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+</details>
+
+</details>
+<details><summary><b>B</b> &nbsp;H</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;J</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q1C.svg" width="100%" alt="What does this print in Python? print(&quot;5&quot; + &quot;5&quot;)"/>
+<details><summary><b>A</b> &nbsp;an error</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;10</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;55</summary>
+<img src="assets/game/e1C.svg" width="520" alt="Correct. Strings join together, so &quot;5&quot; + &quot;5&quot; = &quot;55&quot;."/>
+
+<img src="assets/game/round2.svg" width="100%" alt="Round 2 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q2M.svg" width="100%" alt="If x + 7 = 19, what is x?"/>
+<details><summary><b>A</b> &nbsp;13</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;11</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;12</summary>
+<img src="assets/game/e2M.svg" width="520" alt="Correct. 19 - 7 = 12."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;7</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;6</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;200</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;500</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>B</b> &nbsp;0</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q2L.svg" width="100%" alt="All cats are animals. Tom is a cat. So Tom is..."/>
+<details><summary><b>A</b> &nbsp;can&#x27;t tell</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;a dog</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;an animal</summary>
+<img src="assets/game/e2L.svg" width="520" alt="Correct. If all cats are animals, every cat, including Tom, is one."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;7</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;3</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;500</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;200</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;6</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;200</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;0</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q2C.svg" width="100%" alt="In most languages, arrays start counting at..."/>
+<details><summary><b>A</b> &nbsp;1</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;-1</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;0</summary>
+<img src="assets/game/e2C.svg" width="520" alt="Correct. The first element sits at index 0."/>
+
+<img src="assets/game/round3.svg" width="100%" alt="Round 3 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q3M.svg" width="100%" alt="What is binary 101 in decimal?"/>
+<details><summary><b>A</b> &nbsp;7</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;3</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;5</summary>
+<img src="assets/game/e3M.svg" width="520" alt="Correct. 4 + 0 + 1 = 5."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;20</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;500</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q3L.svg" width="100%" alt="Which is the odd one out?  2, 4, 6, 9"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;9</summary>
+<img src="assets/game/e3L.svg" width="520" alt="Correct. 9 is the only odd number."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;20</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;just 1</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;500</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;6</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q3C.svg" width="100%" alt="What does this print? print(10 % 3)"/>
+<details><summary><b>A</b> &nbsp;3</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;1</summary>
+<img src="assets/game/e3C.svg" width="520" alt="Correct. % is the remainder: 10 = 3*3 + 1."/>
+
+<img src="assets/game/round4.svg" width="100%" alt="Round 4 of 4: pick a door — maths, logic or code"/>
+<details><summary><b>MATHS</b></summary>
+<img src="assets/game/q4M.svg" width="100%" alt="What is 100 / 4 + 5?"/>
+<details><summary><b>A</b> &nbsp;5</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;30</summary>
+<img src="assets/game/e4M.svg" width="520" alt="Correct. 100 / 4 = 25, then + 5 = 30."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;20</summary>
+<img src="assets/game/dead2.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>LOGIC</b></summary>
+<img src="assets/game/q4L.svg" width="100%" alt="How many months of the year have 28 days?"/>
+<details><summary><b>A</b> &nbsp;2</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>B</b> &nbsp;all 12</summary>
+<img src="assets/game/e4L.svg" width="520" alt="Correct. Every month has at least 28 days."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>C</b> &nbsp;just 1</summary>
+<img src="assets/game/dead0.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+<details><summary><b>CODE</b></summary>
+<img src="assets/game/q4C.svg" width="100%" alt="Which HTTP status code means &#x27;page not found&#x27;?"/>
+<details><summary><b>A</b> &nbsp;404</summary>
+<img src="assets/game/e4C.svg" width="520" alt="Correct. 404 Not Found."/>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>B</b> &nbsp;200</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+<details><summary><b>C</b> &nbsp;500</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+<details><summary><b>C</b> &nbsp;0</summary>
+<img src="assets/game/dead1.svg" width="520" alt="Dead end. Try another answer."/>
+</details>
+</details>
+
+</details>
+</details>
+
+</details>
+</details>
+</details>
+<!--GATES:END-->
 
 <img src="assets/sections/footer.svg" width="100%" alt="The archive remains open."/>
 
