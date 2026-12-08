@@ -81,6 +81,26 @@ def explain_svg(rd, ci, q):
          + "\n".join(T(l, SERIF_I, 18, 26, 54 + j * 22, BONE) for j, l in enumerate(ls)) + f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" fill="none" stroke="{BONE_DIM}" opacity=".4"/>')
     write(f"{OUT}/e{rd}{'MLC'[ci]}.svg", svg(w, h, b, title="Correct", desc=q[4], bg=BASALT2, grain=False))
 
+
+def door_svg(rd, ci):
+    cat, col = CATS[ci]; W, H = 1000, 100
+    b = (f'<rect x="1" y="1" width="{W-2}" height="{H-2}" fill="{BASALT2}" stroke="{col}" stroke-width="2"/>'
+         f'<path d="M40,88V44A26,26 0 0 1 92,44V88Z" fill="{BASALT3}" stroke="{col}" stroke-width="2"/>'
+         f'<path d="M50,88V46A16,16 0 0 1 82,46V88Z" fill="{col}" opacity=".25"><animate attributeName="opacity" values=".1;.5;.1" dur="2.6s" repeatCount="indefinite"/></path>'
+         + label(f"round {rd} · gate {ci+1}", 130, 36, col, 10.5) + T(cat, ANTON, 44, 128, 82, BONE, 3)
+         + label("click to open  →", W - 40, 60, col, 12, "end")
+         + f'<rect x="1" y="{H-5}" width="0" height="4" fill="{col}"><animate attributeName="width" values="0;{W-2};0" keyTimes="0;.5;1" dur="5s" begin="{ci*.8}s" repeatCount="indefinite"/></rect>')
+    write(f"{OUT}/door{rd}{'MLC'[ci]}.svg", svg(W, H, b, title=f"Gate: {cat}", desc=f"Round {rd}: open the {cat} gate", bg=BASALT2, grain=False))
+
+def ans_svg(rd, ci, k, text):
+    cat, col = CATS[ci]; w, h = 520, 56
+    size = 20
+    while text_width(text, MONO_M, size, .5) > w - 150 and size > 12: size -= 1
+    b = (f'<rect x="1" y="1" width="{w-2}" height="{h-2}" fill="{BASALT3}" stroke="{col}" stroke-width="1.5" rx="4"/>'
+         f'<rect x="1" y="1" width="46" height="{h-2}" fill="{col}" rx="4"/>' + T("ABC"[k], ANTON, 28, 24, 40, BASALT, 0, "middle")
+         + T(text, MONO_M, size, 64, 36, BONE, .5) + label(f"R{rd}", w - 16, 34, BONE_DIM, 10, "end"))
+    write(f"{OUT}/a{rd}{'MLC'[ci]}{k}.svg", svg(w, h, b, title=f"Answer {'ABC'[k]}: {text}", desc=f"Answer {'ABC'[k]}: {text}", bg=BASALT2, grain=False))
+
 def round_svg(rd):
     W, H = 1000, 190
     b = label(f"round {rd} / {ROUNDS}", 56, 56, BRASS) + T("PICK A", ANTON, 52, 54, 118, BONE, 2) + T("door.", SERIF_I, 56, 56, 170, BONE_DIM)
@@ -98,6 +118,13 @@ def dead_svg(i):
          + "\n".join(T(l, SERIF_I, 18, 26, 54 + j * 22, BONE) for j, l in enumerate(wrap(DEAD[i], SERIF_I, 18, w - 50)))
          + f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" fill="none" stroke="{BONE_DIM}" opacity=".4"/>')
     write(f"{OUT}/dead{i}.svg", svg(w, h, b, title="Dead end", desc=DEAD[i], bg=BASALT2, grain=False))
+
+def enter_svg():
+    W, H = 1000, 100
+    b = (f'<rect x="1" y="1" width="{W-2}" height="{H-2}" fill="{BASALT}" stroke="{BONE}" stroke-width="2"/>' + T("ENTER THE GATES", ANTON, 54, 40, 74, BONE, 4)
+         + label("click here to begin  →", W - 40, 58, BRASS, 12, "end")
+         + f'<rect x="1" y="{H-5}" width="0" height="4" fill="{BRASS}"><animate attributeName="width" values="0;{W-2};0" keyTimes="0;.5;1" dur="4s" repeatCount="indefinite"/></rect>')
+    write(f"{OUT}/enter.svg", svg(W, H, b, title="Enter the gates", desc="Click to begin the quiz", bg=BASALT, grain=False))
 
 def win_svg():
     W, H = 1000, 290; b = ""
@@ -117,25 +144,26 @@ def main():
         round_svg(rd)
         for ci, (cat, col) in enumerate(CATS):
             q = POOL[cat][picks[cat][rd - 1]]
-            qs[(rd, ci)] = q; question_svg(rd, ci, q); explain_svg(rd, ci, q)
+            qs[(rd, ci)] = q; question_svg(rd, ci, q); explain_svg(rd, ci, q); door_svg(rd, ci)
     for i in range(3): dead_svg(i)
-    win_svg()
+    win_svg(); enter_svg()
     def rnd_round(rd):
         s = f'<img src="assets/game/round{rd}.svg" width="100%" alt="Round {rd} of {ROUNDS}: pick a door — maths, logic or code"/>\n'
         for ci, (cat, col) in enumerate(CATS):
             q = qs[(rd, ci)]; text, code, ok, bad, expl = q
             opts = [(ok, True)] + [(w, False) for w in bad]; rnd.shuffle(opts)
-            s += f'<details><summary><b>{cat}</b></summary>\n<img src="assets/game/q{rd}{"MLC"[ci]}.svg" width="100%" alt="{html.escape(text + (" " + code.replace(chr(10), "; ") if code else ""), quote=True)}"/>\n'
+            s += f'<details><summary><img src="assets/game/door{rd}{"MLC"[ci]}.svg" width="100%" alt="Round {rd}: open the {cat} gate"/></summary>\n<img src="assets/game/q{rd}{"MLC"[ci]}.svg" width="100%" alt="{html.escape(text + (" " + code.replace(chr(10), "; ") if code else ""), quote=True)}"/>\n'
             for k, (txt, good) in enumerate(opts):
                 if good:
                     nxt = f'<img src="assets/game/win.svg" width="100%" alt="You escaped."/>' if rd == ROUNDS else "\n" + rnd_round(rd + 1)
                     inner = f'<img src="assets/game/e{rd}{"MLC"[ci]}.svg" width="520" alt="Correct. {html.escape(expl, quote=True)}"/>\n{nxt}'
                 else:
                     inner = f'<img src="assets/game/dead{rnd.randrange(3)}.svg" width="520" alt="Dead end. Try another answer."/>'
-                s += f'<details><summary><b>{"ABC"[k]}</b> &nbsp;{html.escape(txt)}</summary>\n{inner}\n</details>\n'
+                ans_svg(rd, ci, k, txt)
+                s += f'<details><summary><img src="assets/game/a{rd}{"MLC"[ci]}{k}.svg" width="520" alt="Answer {"ABC"[k]}: {html.escape(txt, quote=True)}"/></summary>\n{inner}\n</details>\n'
             s += '</details>\n'
         return s
-    block = "<!--GATES:START-->\n<details><summary><b>ENTER THE GATES</b></summary>\n" + rnd_round(1) + "</details>\n<!--GATES:END-->"
+    block = '<!--GATES:START-->\n<details><summary><img src="assets/game/enter.svg" width="100%" alt="Enter the gates"/></summary>\n' + rnd_round(1) + '</details>\n<!--GATES:END-->'
     r = open(README).read()
     r = re.sub(r"<!--GATES:START-->.*?<!--GATES:END-->", lambda m: block, r, flags=re.S)
     open(README, "w").write(r)
