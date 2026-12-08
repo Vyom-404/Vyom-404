@@ -32,39 +32,61 @@
 
 <img src="assets/stats/languages.svg" width="49%" alt="Primary language per repository"/> <img src="assets/stats/streak.svg" width="49%" alt="Contribution streak"/>
 
-<img src="assets/sections/h-dig.svg" width="100%" alt="04 — The Dig"/>
+<img src="assets/sections/h-game.svg" width="100%" alt="04 — The Lost Wing"/>
 
-<sub><b>Sixteen tiles = my last sixteen real weeks of commits.</b> Four hide the exhibits. Click a tile to dig: dust tiles tell you how HOT, WARM or COLD you are. The relics reshuffle every day.</sub>
+<sub><b>Five rooms. Five riddles.</b> Click the answer you think is right (each is tagged with its room). The right door opens the next room; the wrong ones are dead ends. Refresh the page to start over.</sub>
 
-<table>
-<tr>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c00.svg" width="100%" alt="Sector A1: click to dig"/></summary><img src="assets/dig/o00.svg" width="100%" alt="Sector A1 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c01.svg" width="100%" alt="Sector A2: click to dig"/></summary><img src="assets/dig/o01.svg" width="100%" alt="Sector A2 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c02.svg" width="100%" alt="Sector A3: click to dig"/></summary><img src="assets/dig/o02.svg" width="100%" alt="Sector A3 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c03.svg" width="100%" alt="Sector A4: click to dig"/></summary><img src="assets/dig/o03.svg" width="100%" alt="Sector A4 result"/></details></td>
-</tr>
-<tr>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c04.svg" width="100%" alt="Sector B1: click to dig"/></summary><img src="assets/dig/o04.svg" width="100%" alt="Sector B1 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c05.svg" width="100%" alt="Sector B2: click to dig"/></summary><img src="assets/dig/o05.svg" width="100%" alt="Sector B2 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c06.svg" width="100%" alt="Sector B3: click to dig"/></summary><img src="assets/dig/o06.svg" width="100%" alt="Sector B3 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c07.svg" width="100%" alt="Sector B4: click to dig"/></summary><img src="assets/dig/o07.svg" width="100%" alt="Sector B4 result"/></details></td>
-</tr>
-<tr>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c08.svg" width="100%" alt="Sector C1: click to dig"/></summary><img src="assets/dig/o08.svg" width="100%" alt="Sector C1 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c09.svg" width="100%" alt="Sector C2: click to dig"/></summary><img src="assets/dig/o09.svg" width="100%" alt="Sector C2 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c10.svg" width="100%" alt="Sector C3: click to dig"/></summary><img src="assets/dig/o10.svg" width="100%" alt="Sector C3 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c11.svg" width="100%" alt="Sector C4: click to dig"/></summary><img src="assets/dig/o11.svg" width="100%" alt="Sector C4 result"/></details></td>
-</tr>
-<tr>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c12.svg" width="100%" alt="Sector D1: click to dig"/></summary><img src="assets/dig/o12.svg" width="100%" alt="Sector D1 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c13.svg" width="100%" alt="Sector D2: click to dig"/></summary><img src="assets/dig/o13.svg" width="100%" alt="Sector D2 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c14.svg" width="100%" alt="Sector D3: click to dig"/></summary><img src="assets/dig/o14.svg" width="100%" alt="Sector D3 result"/></details></td>
-<td width="25%" valign="top"><details><summary><img src="assets/dig/c15.svg" width="100%" alt="Sector D4: click to dig"/></summary><img src="assets/dig/o15.svg" width="100%" alt="Sector D4 result"/></details></td>
-</tr>
-</table>
+<details><summary><b>ENTER THE LOST WING</b></summary>
+<img src="assets/game/room1.svg" width="100%" alt="Room I: The Hall of Keys. I have keys, but open no locks. I have space, but no room. You can enter, but never go outside."/>
+<details><summary><b>I · A</b> &nbsp;a keyboard</summary>
+<img src="assets/game/room2.svg" width="100%" alt="Next room"/>
+<details><summary><b>II · A</b> &nbsp;footsteps</summary>
+<img src="assets/game/room3.svg" width="100%" alt="Next room"/>
+<details><summary><b>III · A</b> &nbsp;an echo</summary>
+<img src="assets/game/dead3A.svg" width="520" alt="Dead end: Your answer echoes back. And back. And back."/>
+</details>
+<details><summary><b>III · B</b> &nbsp;a mirror</summary>
+<img src="assets/game/dead3B.svg" width="520" alt="Dead end: The mirror only shows a very confused face."/>
+</details>
+<details><summary><b>III · C</b> &nbsp;a loop</summary>
+<img src="assets/game/room4.svg" width="100%" alt="Next room"/>
+<details><summary><b>IV · A</b> &nbsp;a dream</summary>
+<img src="assets/game/dead4A.svg" width="520" alt="Dead end: The dream fades before you can write it down."/>
+</details>
+<details><summary><b>IV · B</b> &nbsp;a map</summary>
+<img src="assets/game/room5.svg" width="100%" alt="Next room"/>
+<details><summary><b>V · A</b> &nbsp;a hole</summary>
+<img src="assets/game/win.svg" width="100%" alt="You escaped."/>
+</details>
+<details><summary><b>V · B</b> &nbsp;a debt</summary>
+<img src="assets/game/dead5B.svg" width="520" alt="Dead end: The debt grows, but the door doesn't care."/>
+</details>
+<details><summary><b>V · C</b> &nbsp;a shadow</summary>
+<img src="assets/game/dead5C.svg" width="520" alt="Dead end: The shadow shrinks at noon. Not it."/>
+</details>
 
-<details><summary><b>I found all four exhibits</b></summary>
-<img src="assets/dig/win.svg" width="240" alt="Archive complete"/>
+</details>
+<details><summary><b>IV · C</b> &nbsp;a painting</summary>
+<img src="assets/game/dead4C.svg" width="520" alt="Dead end: The painting has no cities, only brushstrokes."/>
+</details>
+
+</details>
+
+</details>
+<details><summary><b>II · B</b> &nbsp;coins</summary>
+<img src="assets/game/dead2B.svg" width="520" alt="Dead end: The coins ring out. A trapdoor opens beneath them. Wrong."/>
+</details>
+<details><summary><b>II · C</b> &nbsp;time</summary>
+<img src="assets/game/dead2C.svg" width="520" alt="Dead end: Time passes. The door does not care."/>
+</details>
+
+</details>
+<details><summary><b>I · B</b> &nbsp;a vault</summary>
+<img src="assets/game/dead1B.svg" width="520" alt="Dead end: The vault swings open on nothing but dust and a draft."/>
+</details>
+<details><summary><b>I · C</b> &nbsp;a map</summary>
+<img src="assets/game/dead1C.svg" width="520" alt="Dead end: The map unfolds into a perfectly blank page."/>
+</details>
 </details>
 
 <img src="assets/sections/footer.svg" width="100%" alt="The archive remains open."/>
