@@ -133,9 +133,6 @@ if __name__ == "__main__":
     except Exception as e:
         print("could not refresh stats:", e, file=sys.stderr); sys.exit(1)
     total = HEADLINE if HEADLINE is not None else sum(x[2] for x in days)
-    os.makedirs('../game', exist_ok=True) if False else None
-    gp = os.path.join(HERE, '..', 'game', 'data.json'); os.makedirs(os.path.dirname(gp), exist_ok=True)
-    json.dump({'user': USER, 'generated': dt.date.today().isoformat(), 'days': [[d, l, n] for d, l, n in days]}, open(gp, 'w'))
     draw_heatmap(days, total); draw_languages(langs, n); draw_streak(cur, longest, active, lastday)
     json.dump({"user": USER, "generated": dt.date.today().isoformat(), "contributions_last_year": total, "current_streak": cur, "longest_streak_in_window": longest,
                "active_days": active, "languages_by_repo": dict(langs), "public_repos_counted": n}, open(os.path.join(OUT, "data.json"), "w"), indent=1)
