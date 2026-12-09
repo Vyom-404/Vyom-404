@@ -96,6 +96,6 @@ if __name__ == "__main__":
     divider("divider-a", CINNABAR, 0); divider("divider-b", VERDIGRIS, 7)
     header("h-exhibits", "01", "§ 01 — catalogue of works", "the", "EXHIBITS", "four specimens", CINNABAR)
     header("h-constellation", "02", "§ 02 — technical index", "the", "CONSTELLATION", "fifteen instruments", VERDIGRIS)
-    header("h-game", "04", "§ 04 — interactive", "the", "GATES", "four rounds · maths · logic · code", CINNABAR)
+    header("h-specimen", "04", "§ 04 — living plate", "the", "SPECIMEN", "grown from real commits", CINNABAR)
     header("h-ledger", "03", "§ 03 — activity record", "the", "LEDGER", "public contributions only", BRASS)
     preface()
