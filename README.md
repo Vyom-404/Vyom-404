@@ -1,45 +1,75 @@
 <div align="center">
 
-<img src="assets/hero/hero.gif" width="100%" alt="VYOM — The Forbidden Archive. A digital universe by Vyom Gupta."/>
+<a name="top"></a>
+<img src="assets/tour/hero.svg" width="100%" alt="Vyom Gupta. Student at Scaler School of Technology. Full-stack, backend and AI and ML. Vee the robot guide offers a tour."/>
 
-<img src="assets/sections/marquee.svg" width="100%" alt="Software engineering, full-stack development, backend engineering, artificial intelligence, machine learning, computer vision"/>
+<a href="#stop-1"><img src="assets/tour/start.svg" width="300" alt="Start the tour"/></a>
 
-<img src="assets/sections/preface.svg" width="100%" alt="Preface: Vyom Gupta, student at Scaler School of Technology. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision."/>
+<sub>Or jump straight to a stop:</sub>
 
-<img src="assets/sections/divider-a.svg" width="100%" alt=""/>
+<a href="#stop-1"><img src="assets/tour/pill1.svg" width="128" alt="Stop 1: About"/></a>
+<a href="#stop-2"><img src="assets/tour/pill2.svg" width="128" alt="Stop 2: Projects"/></a>
+<a href="#stop-3"><img src="assets/tour/pill3.svg" width="128" alt="Stop 3: Toolkit"/></a>
+<a href="#stop-4"><img src="assets/tour/pill4.svg" width="128" alt="Stop 4: Numbers"/></a>
+<a href="#stop-5"><img src="assets/tour/pill5.svg" width="128" alt="Stop 5: Specimen"/></a>
+<a href="#stop-6"><img src="assets/tour/pill6.svg" width="128" alt="Stop 6: Contact"/></a>
 
-<img src="assets/sections/h-exhibits.svg" width="100%" alt="01 — The Exhibits"/>
+<br/><br/>
 
-<img src="assets/sections/plate-1-aarogya.svg" width="100%" alt="Exhibit 01, Aarogya Key: privacy-preserving healthcare data protection — anonymization, pseudonymization and protection against re-identification."/>
+<a name="stop-1"></a>
+<img src="assets/tour/h1.svg" width="100%" alt="Stop 1: Who is Vyom?"/>
 
-<img src="assets/sections/plate-2-attendx.svg" width="100%" alt="Exhibit 02, AttendX: hostel attendance with college authentication, Wi-Fi verification, geofencing and face-based identity verification."/>
+<img src="assets/tour/about.svg" width="100%" alt="Vyom Gupta, student at Scaler School of Technology. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision."/>
 
-<img src="assets/sections/plate-3-devconnect.svg" width="100%" alt="Exhibit 03, DevConnect: a developer networking platform built while exploring Java, Spring Boot and PostgreSQL."/>
+<p align="right"><a href="#stop-2"><img src="assets/tour/next1.svg" width="260" alt="Next: Projects"/></a></p>
 
-<img src="assets/sections/plate-4-railways.svg" width="100%" alt="Exhibit 04, Indian Railways AI: an exploration into intelligent train tracking inspired by flight tracking platforms."/>
+<br/>
 
-<img src="assets/sections/divider-b.svg" width="100%" alt=""/>
+<a name="stop-2"></a>
+<img src="assets/tour/h2.svg" width="100%" alt="Stop 2: The Projects"/>
 
-<img src="assets/sections/h-constellation.svg" width="100%" alt="02 — The Constellation"/>
+<img src="assets/tour/projects.svg" width="100%" alt="Projects: Aarogya Key (privacy-preserving healthcare data protection), AttendX (hostel attendance with Wi-Fi, geofencing and face verification), DevConnect (developer networking platform in Java, Spring Boot and PostgreSQL), Indian Railways AI (an exploration into intelligent train tracking)."/>
 
-<img src="assets/sections/constellation.svg" width="100%" alt="Technologies: Java, JavaScript, Python, React, Spring Boot, Node.js, Express, MongoDB, PostgreSQL, MySQL, HTML, CSS, GSAP, Git, GitHub."/>
+<p align="right"><a href="#stop-3"><img src="assets/tour/next2.svg" width="260" alt="Next: Toolkit"/></a></p>
 
-<img src="assets/sections/divider-a.svg" width="100%" alt=""/>
+<br/>
 
-<img src="assets/sections/h-ledger.svg" width="100%" alt="03 — The Ledger"/>
+<a name="stop-3"></a>
+<img src="assets/tour/h3.svg" width="100%" alt="Stop 3: The Toolkit"/>
+
+<img src="assets/tour/toolkit.svg" width="100%" alt="Toolkit: Java, JavaScript, Python, HTML, CSS, React, Spring Boot, Node.js, Express, GSAP, MongoDB, PostgreSQL, MySQL, Git, GitHub."/>
+
+<p align="right"><a href="#stop-4"><img src="assets/tour/next3.svg" width="260" alt="Next: Numbers"/></a></p>
+
+<br/>
+
+<a name="stop-4"></a>
+<img src="assets/stats/h4.svg" width="100%" alt="Stop 4: The Numbers"/>
 
 <img src="assets/stats/contributions.svg" width="100%" alt="Public contribution calendar for the last year"/>
 
 <img src="assets/stats/languages.svg" width="49%" alt="Primary language per repository"/> <img src="assets/stats/streak.svg" width="49%" alt="Contribution streak"/>
 
-<img src="assets/sections/h-specimen.svg" width="100%" alt="04 — The Specimen"/>
-
-<img src="assets/specimen/plate.svg" width="100%" alt="A generative specimen grown from my last 30 days of public contributions. Every dot is a real day, coloured by how much I committed. A new, one-of-a-kind specimen is regrown every two hours."/>
-
-<img src="assets/sections/footer.svg" width="100%" alt="The archive remains open."/>
+<p align="right"><a href="#stop-5"><img src="assets/tour/next4.svg" width="260" alt="Next: Specimen"/></a></p>
 
 <br/>
 
-<a href="https://github.com/Vyom-404"><img src="assets/sections/btn-github.svg" width="250" alt="GitHub"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vyom-gupta-448bb5321/"><img src="assets/sections/btn-linkedin.svg" width="250" alt="LinkedIn"/></a>
+<a name="stop-5"></a>
+<img src="assets/specimen/h5.svg" width="100%" alt="Stop 5: The Specimen"/>
+
+<img src="assets/specimen/plate.svg" width="100%" alt="A generative specimen grown from my last 30 days of public contributions. Every dot is a real day. A new specimen is regrown every two hours."/>
+
+<p align="right"><a href="#stop-6"><img src="assets/tour/next5.svg" width="260" alt="Next: Say hello"/></a></p>
+
+<br/>
+
+<a name="stop-6"></a>
+<img src="assets/tour/farewell.svg" width="100%" alt="See you in the next commit."/>
+
+<br/>
+
+<a href="https://github.com/Vyom-404"><img src="assets/tour/btn-github.svg" width="250" alt="GitHub"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vyom-gupta-448bb5321/"><img src="assets/tour/btn-linkedin.svg" width="250" alt="LinkedIn"/></a>
+
+<sub><a href="#top">Back to the start of the tour</a></sub>
 
 </div>
