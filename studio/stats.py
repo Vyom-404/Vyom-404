@@ -134,6 +134,7 @@ if __name__ == "__main__":
         print("could not refresh stats:", e, file=sys.stderr); sys.exit(1)
     total = HEADLINE if HEADLINE is not None else sum(x[2] for x in days)
     draw_heatmap(days, total); draw_languages(langs, n); draw_streak(cur, longest, active, lastday)
+    import specimen; specimen.build(days)
     json.dump({"user": USER, "generated": dt.date.today().isoformat(), "contributions_last_year": total, "current_streak": cur, "longest_streak_in_window": longest,
                "active_days": active, "languages_by_repo": dict(langs), "public_repos_counted": n}, open(os.path.join(OUT, "data.json"), "w"), indent=1)
     print(json.load(open(os.path.join(OUT, "data.json"))))

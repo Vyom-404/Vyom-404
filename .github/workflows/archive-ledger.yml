@@ -1,4 +1,4 @@
-name: Refresh the ledger and re-shuffle the gates
+name: Refresh the ledger and regrow the specimen
 
 on:
   schedule:
@@ -21,11 +21,9 @@ jobs:
         run: python studio/stats.py
         env:
           GH_USER: ${{ github.repository_owner }}
-      - name: Re-draw and re-shuffle the Gates questions
-        run: python studio/gates.py
       - name: Commit if changed
         run: |
           git config user.name "archive-ledger"
           git config user.email "actions@users.noreply.github.com"
-          git add assets/stats assets/game README.md
+          git add assets/stats assets/specimen
           git diff --cached --quiet || (git commit -m "ledger: refresh stats" && git push)
