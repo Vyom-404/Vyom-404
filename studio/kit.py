@@ -1,18 +1,16 @@
-"""Shared design kit for the profile. Palette: midnight ink, ivory, champagne, jade, coral.
-All type is converted to vector outlines so every SVG renders identically on GitHub."""
+"""THE FORBIDDEN ARCHIVE — shared design kit.
+Text is converted to vector outlines so every SVG renders identically on GitHub
+(SVGs loaded through <img> cannot use web fonts)."""
 import json, os, math, random
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-INK = "#0F1626"; INK2 = "#18223A"; INK3 = "#26324F"
-IVORY = "#F6F0E4"; PAPER = "#EBE2CF"
-CHAMP = "#C9A45C"; JADE = "#1F7A68"; JADE2 = "#5CC4AB"; CORAL = "#E5705A"
-MUTE_D = "#9AA3B8"; MUTE_L = "#6A6E7C"
-
-SERIF = "DMSerifDisplay-Regular.ttf"; SERIF_I = "DMSerifDisplay-Italic.ttf"
-SANS = "Poppins-Regular.ttf"; SANS_M = "Poppins-Medium.ttf"; SANS_SB = "Poppins-SemiBold.ttf"
+# ---- palette: 5 colours, from oxidised copper, cinnabar pigment, antique brass, vellum and basalt
+BASALT = "#0D0E0C"; BASALT2 = "#161815"; BASALT3 = "#23261F"
+VERDIGRIS = "#5FB09A"; CINNABAR = "#C23B22"; BRASS = "#CDA24A"; BONE = "#E9E0C9"
+BONE_DIM = "#A59E8B"
 
 _fonts = {}
 def font(name):
@@ -21,14 +19,21 @@ def font(name):
         _fonts[name] = (f, f.getGlyphSet(), f["cmap"].getBestCmap(), f["head"].unitsPerEm, f["hmtx"])
     return _fonts[name]
 
+ANTON = "Anton-Regular.ttf"; SERIF_I = "DMSerifDisplay-Italic.ttf"; SERIF = "DMSerifDisplay-Regular.ttf"
+MONO = "IBMPlexMono-Regular.ttf"; MONO_M = "IBMPlexMono-Medium.ttf"
+
 def text_width(s, fname, size, ls=0):
-    f, gs, cmap, upm, hmtx = font(fname); w = 0
+    f, gs, cmap, upm, hmtx = font(fname)
+    w = 0
     for ch in s:
-        g = cmap.get(ord(ch)) or cmap.get(ord("?")); w += hmtx[g][0] * size / upm + ls
+        g = cmap.get(ord(ch)) or cmap.get(ord("?"))
+        w += hmtx[g][0] * size / upm + ls
     return w - ls if s else 0
 
 def text_path(s, fname, size, x=0, y=0, ls=0, anchor="start"):
-    f, gs, cmap, upm, hmtx = font(fname); sc = size / upm
+    """Return SVG path data for string s, baseline at y."""
+    f, gs, cmap, upm, hmtx = font(fname)
+    sc = size / upm
     w = text_width(s, fname, size, ls)
     if anchor == "middle": x -= w / 2
     elif anchor == "end": x -= w
@@ -36,7 +41,8 @@ def text_path(s, fname, size, x=0, y=0, ls=0, anchor="start"):
     for ch in s:
         g = cmap.get(ord(ch)) or cmap.get(ord("?"))
         pen = SVGPathPen(gs, ntos=lambda v: f"{v:.1f}")
-        gs[g].draw(TransformPen(pen, (sc, 0, 0, -sc, cx, y)))
+        tp = TransformPen(pen, (sc, 0, 0, -sc, cx, y))
+        gs[g].draw(tp)
         d = pen.getCommands()
         if d: out.append(d)
         cx += hmtx[g][0] * sc + ls
@@ -44,7 +50,7 @@ def text_path(s, fname, size, x=0, y=0, ls=0, anchor="start"):
 
 def T(s, fname, size, x, y, fill, ls=0, anchor="start", opacity=None, extra=""):
     op = f' opacity="{opacity}"' if opacity is not None else ""
-    return f'<path d="{text_path(s, fname, size, x, y, ls, anchor)}" fill="{fill}"{op} {extra}/>'
+    return f'<path d="{text_path(s,fname,size,x,y,ls,anchor)}" fill="{fill}"{op} {extra}/>'
 
 def wrap(s, fname, size, maxw, ls=0):
     words = s.split(); lines = []; cur = ""
@@ -58,29 +64,31 @@ def wrap(s, fname, size, maxw, ls=0):
 def para(s, fname, size, x, y, maxw, lh, fill, ls=0, opacity=None):
     return "\n".join(T(l, fname, size, x, y + i * lh, fill, ls, opacity=opacity) for i, l in enumerate(wrap(s, fname, size, maxw, ls)))
 
-def label(s, x, y, fill=MUTE_L, size=11, anchor="start", ls=2.2, opacity=None):
-    return T(s.upper(), SANS_M, size, x, y, fill, ls, anchor, opacity)
-
 ICONS = json.load(open(os.path.join(HERE, "icons.json")))
 def icon(name, x, y, size, fill):
     ic = ICONS[name]; vb = float(ic["vb"].split()[2]); sc = size / vb
     return f'<g transform="translate({x - size/2:.1f},{y - size/2:.1f}) scale({sc:.4f})" fill="{fill}">' + "".join(f'<path d="{d}"/>' for d in ic["d"]) + "</g>"
 
-def stars(n, w, h, seed=3, y_max=None, color=IVORY):
-    r = random.Random(seed); out = ""
-    for i in range(n):
-        x, y = r.uniform(8, w - 8), r.uniform(8, y_max or h - 8); rad = r.choice([.7, .9, 1.2, 1.6])
-        tw = f'<animate attributeName="opacity" values=".2;.95;.2" dur="{r.uniform(3,8):.1f}s" begin="{r.uniform(0,6):.1f}s" repeatCount="indefinite"/>' if i % 3 == 0 else ""
-        out += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rad}" fill="{color}" opacity=".45">{tw}</circle>'
-    return out
-
-def svg(w, h, body, defs="", title="", desc="", fill=IVORY, radius=28, border=True):
+def svg(w, h, body, defs="", title="", desc="", bg=BASALT, grain=True):
+    g = ""
+    if grain:
+        defs += '<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.95  0 0 0 0 0.8  0 0 0 0.55 0"/></filter>'
+        g = f'<rect width="{w}" height="{h}" filter="url(#grain)" opacity="0.07"/>'
     t = f"<title>{title}</title><desc>{desc}</desc>" if title else ""
-    bd = f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="{radius}" fill="none" stroke="{CHAMP}" stroke-opacity=".35"/>' if border else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img">{t}'
-            f'<defs>{defs}<clipPath id="card"><rect width="{w}" height="{h}" rx="{radius}"/></clipPath></defs>'
-            f'<g clip-path="url(#card)"><rect width="{w}" height="{h}" fill="{fill}"/>{body}</g>{bd}</svg>')
+            f'<defs>{defs}</defs><rect width="{w}" height="{h}" fill="{bg}"/>{body}{g}</svg>')
+
+def label(s, x, y, fill=BONE_DIM, size=11, anchor="start", ls=1.6, opacity=None):
+    return T(s.upper(), MONO, size, x, y, fill, ls, anchor, opacity)
+
+def frame_marks(w, h, c=BONE_DIM, m=18, l=14, op=0.5):
+    """small registration/crop marks in the corners — archival print feel"""
+    p = ""
+    for (x, y, dx, dy) in [(m, m, 1, 1), (w - m, m, -1, 1), (m, h - m, 1, -1), (w - m, h - m, -1, -1)]:
+        p += f'M{x},{y + dy*l}V{y}H{x + dx*l}'
+    return f'<path d="{p}" fill="none" stroke="{c}" stroke-width="1" opacity="{op}"/>'
 
 def write(path, s):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    open(path, "w").write(s); print(f"{os.path.relpath(path)}  {len(s)/1024:.1f} KB")
+    open(path, "w").write(s)
+    print(f"{os.path.relpath(path)}  {len(s)/1024:.1f} KB")
