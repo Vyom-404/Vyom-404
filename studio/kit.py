@@ -6,13 +6,11 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-INK = "#0F1626"; INK2 = "#18223A"; INK3 = "#26324F"
-IVORY = "#F6F0E4"; PAPER = "#EBE2CF"
-CHAMP = "#C9A45C"; JADE = "#1F7A68"; JADE2 = "#5CC4AB"; CORAL = "#E5705A"
-MUTE_D = "#9AA3B8"; MUTE_L = "#6A6E7C"
+# terminal palette: obsidian, ivory, champagne, mint, ember  (+ a dim grey for comments)
+OBS = "#090B10"; OBS2 = "#11141B"; OBS3 = "#1B202A"; OBS4 = "#2A3140"
+IVORY = "#EDE6D6"; CHAMP = "#D8B16A"; MINT = "#7FD6C2"; EMBER = "#FF7A59"; DIM = "#6F7889"
 
-SERIF = "DMSerifDisplay-Regular.ttf"; SERIF_I = "DMSerifDisplay-Italic.ttf"
-SANS = "Poppins-Regular.ttf"; SANS_M = "Poppins-Medium.ttf"; SANS_SB = "Poppins-SemiBold.ttf"
+MONO = "IBMPlexMono-Regular.ttf"; MONO_M = "IBMPlexMono-Medium.ttf"; MONO_B = "IBMPlexMono-Bold.ttf"
 
 _fonts = {}
 def font(name):
@@ -58,8 +56,8 @@ def wrap(s, fname, size, maxw, ls=0):
 def para(s, fname, size, x, y, maxw, lh, fill, ls=0, opacity=None):
     return "\n".join(T(l, fname, size, x, y + i * lh, fill, ls, opacity=opacity) for i, l in enumerate(wrap(s, fname, size, maxw, ls)))
 
-def label(s, x, y, fill=MUTE_L, size=11, anchor="start", ls=2.2, opacity=None):
-    return T(s.upper(), SANS_M, size, x, y, fill, ls, anchor, opacity)
+def label(s, x, y, fill=DIM, size=11, anchor="start", ls=1.6, opacity=None):
+    return T(s.upper(), MONO_M, size, x, y, fill, ls, anchor, opacity)
 
 ICONS = json.load(open(os.path.join(HERE, "icons.json")))
 def icon(name, x, y, size, fill):

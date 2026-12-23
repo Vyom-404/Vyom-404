@@ -1,75 +1,59 @@
 <div align="center">
 
 <a name="top"></a>
-<img src="assets/tour/hero.svg" width="100%" alt="Vyom Gupta. Student at Scaler School of Technology. Full-stack, backend and AI and ML. Vee the robot guide offers a tour."/>
+<img src="assets/term/hero.svg" width="100%" alt="Vyom Gupta. A terminal boots up and prints a pixel-art VYOM logo with a neofetch summary: Scaler School of Technology; backend, full-stack, AI/ML and computer vision."/>
 
-<a href="#stop-1"><img src="assets/tour/start.svg" width="300" alt="Start the tour"/></a>
+<sub><code>$ ./tour --start</code> &nbsp;press a key to jump:</sub>
 
-<sub>Or jump straight to a stop:</sub>
-
-<a href="#stop-1"><img src="assets/tour/pill1.svg" width="128" alt="Stop 1: About"/></a>
-<a href="#stop-2"><img src="assets/tour/pill2.svg" width="128" alt="Stop 2: Projects"/></a>
-<a href="#stop-3"><img src="assets/tour/pill3.svg" width="128" alt="Stop 3: Toolkit"/></a>
-<a href="#stop-4"><img src="assets/tour/pill4.svg" width="128" alt="Stop 4: Numbers"/></a>
-<a href="#stop-5"><img src="assets/tour/pill5.svg" width="128" alt="Stop 5: Specimen"/></a>
-<a href="#stop-6"><img src="assets/tour/pill6.svg" width="128" alt="Stop 6: Contact"/></a>
-
-<br/><br/>
-
-<a name="stop-1"></a>
-<img src="assets/tour/h1.svg" width="100%" alt="Stop 1: Who is Vyom?"/>
-
-<img src="assets/tour/about.svg" width="100%" alt="Vyom Gupta, student at Scaler School of Technology. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision."/>
-
-<p align="right"><a href="#stop-2"><img src="assets/tour/next1.svg" width="260" alt="Next: Projects"/></a></p>
+<a href="#about"><img src="assets/term/key1.svg" width="126" alt="Key 1: about"/></a>
+<a href="#projects"><img src="assets/term/key2.svg" width="126" alt="Key 2: projects"/></a>
+<a href="#stack"><img src="assets/term/key3.svg" width="126" alt="Key 3: stack"/></a>
+<a href="#ledger"><img src="assets/term/key4.svg" width="126" alt="Key 4: ledger"/></a>
+<a href="#bloom"><img src="assets/term/key5.svg" width="126" alt="Key 5: bloom"/></a>
+<a href="#exit"><img src="assets/term/key6.svg" width="126" alt="Key 6: exit"/></a>
 
 <br/>
 
-<a name="stop-2"></a>
-<img src="assets/tour/h2.svg" width="100%" alt="Stop 2: The Projects"/>
+<a name="about"></a>
+<img src="assets/term/about.svg" width="100%" alt="cat about.txt: I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products. Education: Scaler School of Technology. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision."/>
 
-<img src="assets/tour/projects.svg" width="100%" alt="Projects: Aarogya Key (privacy-preserving healthcare data protection), AttendX (hostel attendance with Wi-Fi, geofencing and face verification), DevConnect (developer networking platform in Java, Spring Boot and PostgreSQL), Indian Railways AI (an exploration into intelligent train tracking)."/>
+<a name="projects"></a>
+<img src="assets/term/rain1.svg" width="100%" alt="Session 02: projects"/>
 
-<p align="right"><a href="#stop-3"><img src="assets/tour/next2.svg" width="260" alt="Next: Toolkit"/></a></p>
+<img src="assets/term/aarogya.svg" width="100%" alt="Aarogya Key: privacy-preserving healthcare data protection, anonymization, pseudonymization and protection against re-identification."/>
 
-<br/>
+<img src="assets/term/attendx.svg" width="100%" alt="AttendX: hostel attendance with college authentication, Wi-Fi verification, geofencing and face-based identity verification."/>
 
-<a name="stop-3"></a>
-<img src="assets/tour/h3.svg" width="100%" alt="Stop 3: The Toolkit"/>
+<img src="assets/term/devconnect.svg" width="100%" alt="DevConnect: a developer networking platform built while exploring Java, Spring Boot and PostgreSQL."/>
 
-<img src="assets/tour/toolkit.svg" width="100%" alt="Toolkit: Java, JavaScript, Python, HTML, CSS, React, Spring Boot, Node.js, Express, GSAP, MongoDB, PostgreSQL, MySQL, Git, GitHub."/>
+<img src="assets/term/railways.svg" width="100%" alt="Indian Railways AI: an exploration into intelligent train tracking, inspired by flight tracking platforms."/>
 
-<p align="right"><a href="#stop-4"><img src="assets/tour/next3.svg" width="260" alt="Next: Numbers"/></a></p>
+<a name="stack"></a>
+<img src="assets/term/rain2.svg" width="100%" alt="Session 03: stack"/>
 
-<br/>
+<img src="assets/term/stack.svg" width="100%" alt="Stack: Java, JavaScript, Python, HTML, CSS, React, Spring Boot, Node.js, Express, GSAP, MongoDB, PostgreSQL, MySQL, Git, GitHub."/>
 
-<a name="stop-4"></a>
-<img src="assets/stats/h4.svg" width="100%" alt="Stop 4: The Numbers"/>
+<a name="ledger"></a>
+<img src="assets/term/rain3.svg" width="100%" alt="Session 04: ledger"/>
 
-<img src="assets/stats/contributions.svg" width="100%" alt="Public contribution calendar for the last year"/>
+<img src="assets/ledger/contributions.svg" width="100%" alt="Public contribution calendar for the last year, from live GitHub data"/>
 
-<img src="assets/stats/languages.svg" width="49%" alt="Primary language per repository"/> <img src="assets/stats/streak.svg" width="49%" alt="Contribution streak"/>
+<img src="assets/ledger/languages.svg" width="49.2%" alt="Primary language per repository"/> <img src="assets/ledger/streak.svg" width="49.2%" alt="Contribution streak and last 30 days"/>
 
-<p align="right"><a href="#stop-5"><img src="assets/tour/next4.svg" width="260" alt="Next: Specimen"/></a></p>
+<a name="bloom"></a>
+<img src="assets/term/rain4.svg" width="100%" alt="Session 05: bloom"/>
 
-<br/>
+<img src="assets/bloom/bloom.svg" width="100%" alt="A generative bloom grown from my last 30 days of public contributions. Every dot is a real day. A new one is regrown every two hours."/>
 
-<a name="stop-5"></a>
-<img src="assets/specimen/h5.svg" width="100%" alt="Stop 5: The Specimen"/>
+<a name="exit"></a>
+<img src="assets/term/rain5.svg" width="100%" alt="Session 06: exit"/>
 
-<img src="assets/specimen/plate.svg" width="100%" alt="A generative specimen grown from my last 30 days of public contributions. Every dot is a real day. A new specimen is regrown every two hours."/>
-
-<p align="right"><a href="#stop-6"><img src="assets/tour/next5.svg" width="260" alt="Next: Say hello"/></a></p>
-
-<br/>
-
-<a name="stop-6"></a>
-<img src="assets/tour/farewell.svg" width="100%" alt="See you in the next commit."/>
+<img src="assets/term/exit.svg" width="100%" alt="Thanks for visiting. See you in the next commit. Connection to archive closed."/>
 
 <br/>
 
-<a href="https://github.com/Vyom-404"><img src="assets/tour/btn-github.svg" width="250" alt="GitHub"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vyom-gupta-448bb5321/"><img src="assets/tour/btn-linkedin.svg" width="250" alt="LinkedIn"/></a>
+<a href="https://github.com/Vyom-404"><img src="assets/term/btn-github.svg" width="270" alt="open github"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vyom-gupta-448bb5321/"><img src="assets/term/btn-linkedin.svg" width="270" alt="open linkedin"/></a>
 
-<sub><a href="#top">Back to the start of the tour</a></sub>
+<sub><a href="#top"><code>$ cd ~</code></a></sub>
 
 </div>

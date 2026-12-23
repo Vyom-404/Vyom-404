@@ -1,4 +1,4 @@
-name: Refresh the ledger and regrow the specimen
+name: Refresh the ledger and regrow the bloom
 
 on:
   schedule:
@@ -25,5 +25,5 @@ jobs:
         run: |
           git config user.name "archive-ledger"
           git config user.email "actions@users.noreply.github.com"
-          git add assets/stats assets/specimen
+          git add assets/ledger assets/bloom
           git diff --cached --quiet || (git commit -m "ledger: refresh stats" && git push)
