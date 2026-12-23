@@ -16,11 +16,7 @@ def build(projects):
 
 {keys}
 
-<sub>psst: one session is not in the menu.</sub>
-
-**Extras:** Matrix-rain dividers, plus a hidden session between Session 05 (bloom) and Session 06 (exit). It is not in the keycap menu; the small “psst” line is the only hint.
-
-**Extra craziness:** `ls -a` reveals a `.secrets` folder. The session refuses `sudo make me a sandwich` and `rm -rf /`, then shares a programming fortune and a cow saying “ship it!”
+<sub>psst: there may be more between the bloom and the exit.</sub>
 
 <br/>
 
@@ -49,9 +45,14 @@ def build(projects):
 
 {img("assets/bloom/bloom.svg", "A generative bloom grown from my last 30 days of public contributions. Every dot is a real day. A new one is regrown every two hours.")}
 
-{img(A+"/rain6.svg", "Hidden session")}
+<details>
+<summary>Found something? Open the unlisted session.</summary>
 
-{img(A+"/secret.svg", "Hidden easter-egg terminal: ls -a reveals a .secrets folder, sudo make me a sandwich and rm -rf / are refused, a programming fortune and a cow saying ship it.")}
+{img(A+"/rain6.svg", "Hidden session divider")}
+
+{img(A+"/secret.svg", "Hidden terminal easter egg")}
+
+</details>
 
 <a name="exit"></a>
 {img(A+"/rain5.svg", "Session 06: exit")}
