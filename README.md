@@ -12,6 +12,8 @@
 <a href="#bloom"><img src="assets/term/key5.svg" width="126" alt="Key 5: bloom"/></a>
 <a href="#exit"><img src="assets/term/key6.svg" width="126" alt="Key 6: exit"/></a>
 
+<sub>psst: one session is not in the menu.</sub>
+
 <br/>
 
 <a name="about"></a>
@@ -44,6 +46,10 @@
 <img src="assets/term/rain4.svg" width="100%" alt="Session 05: bloom"/>
 
 <img src="assets/bloom/bloom.svg" width="100%" alt="A generative bloom grown from my last 30 days of public contributions. Every dot is a real day. A new one is regrown every two hours."/>
+
+<img src="assets/term/rain6.svg" width="100%" alt="Hidden session"/>
+
+<img src="assets/term/secret.svg" width="100%" alt="Hidden easter-egg terminal: ls -a reveals a .secrets folder, sudo make me a sandwich is refused, a programming fortune and a cow saying ship it."/>
 
 <a name="exit"></a>
 <img src="assets/term/rain5.svg" width="100%" alt="Session 06: exit"/>

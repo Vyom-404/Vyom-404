@@ -42,6 +42,53 @@ def repos_nonfork():
         page += 1
     return langs, count
 
+
+TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+LVL = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
+
+def api(url, data=None):
+    hdr = {"User-Agent": "archive-ledger", "Authorization": f"bearer {TOKEN}"}
+    if data is not None: hdr["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=json.dumps(data).encode() if data is not None else None, headers=hdr)
+    with urllib.request.urlopen(req, timeout=30) as r: return json.loads(r.read().decode())
+
+def parse_graphql(resp):
+    cal = resp["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    days = sorted((d["date"], LVL.get(d["contributionLevel"], 0), d["contributionCount"]) for w in cal["weeks"] for d in w["contributionDays"])
+    return days, cal["totalContributions"]
+
+def contributions_api():
+    q = 'query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}'
+    days, total = parse_graphql(api("https://api.github.com/graphql", {"query": q, "variables": {"u": USER}}))
+    if len(days) < 300: raise RuntimeError("graphql calendar too short")
+    return days, total
+
+def repos_api():
+    langs, count, page = Counter(), 0, 1
+    while page < 10:
+        rows = api(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner&page={page}")
+        if not rows: break
+        for r in rows:
+            if r.get("fork"): continue
+            count += 1
+            if r.get("language"): langs[r["language"]] += 1
+        if len(rows) < 100: break
+        page += 1
+    return langs, count
+
+def fetch_all():
+    """authenticated API first (reliable on GitHub Actions); public-page scraping as the fallback"""
+    errs = []
+    if TOKEN:
+        try:
+            days, total = contributions_api(); langs, n = repos_api(); print("source: GitHub API", file=sys.stderr); return days, total, langs, n
+        except Exception as e: errs.append(f"api: {e}")
+    try:
+        days = contributions(); langs, n = repos_nonfork(); total = HEADLINE if HEADLINE is not None else sum(x[2] for x in days)
+        print("source: public pages", file=sys.stderr); return days, total, langs, n
+    except Exception as e: errs.append(f"scrape: {e}")
+    raise RuntimeError("; ".join(errs))
+
 # ---------------------------------------------------------------- streaks
 def streaks(days):
     today = dt.date.today()
@@ -118,10 +165,9 @@ def draw_streak(days, cur, longest, active, lastday):
 OUT = os.path.join(HERE, "..", "assets", "ledger")
 if __name__ == "__main__":
     try:
-        days = contributions(); langs, n = repos_nonfork(); cur, longest, active, lastday = streaks(days)
+        days, total, langs, n = fetch_all(); cur, longest, active, lastday = streaks(days)
     except Exception as e:
         print("could not refresh stats:", e, file=sys.stderr); sys.exit(1)
-    total = HEADLINE if HEADLINE is not None else sum(x[2] for x in days)
     draw_heatmap(days, total, cur, longest, active); draw_langs(langs, n); draw_streak(days, cur, longest, active, lastday)
     import specimen; specimen.build(days)
     json.dump({"user": USER, "generated": dt.date.today().isoformat(), "contributions_last_year": total, "current_streak": cur, "longest_streak_in_window": longest,

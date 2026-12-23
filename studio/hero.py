@@ -74,4 +74,4 @@ def rain(name, label_text, seed, cols=42):
     write(f"{OUT}/{name}.svg", s)
 
 if __name__ == "__main__":
-    hero(); keys(); rain("rain1", "session 02 / projects", 1); rain("rain2", "session 03 / stack", 2); rain("rain3", "session 04 / ledger", 3); rain("rain4", "session 05 / bloom", 4); rain("rain5", "session 06 / exit", 5)
+    hero(); keys(); rain("rain1", "session 02 / projects", 1); rain("rain2", "session 03 / stack", 2); rain("rain3", "session 04 / ledger", 3); rain("rain4", "session 05 / bloom", 4); rain("rain5", "session 06 / exit", 5); rain("rain6", "hidden session", 6)

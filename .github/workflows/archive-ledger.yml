@@ -2,11 +2,19 @@ name: Refresh the ledger and regrow the bloom
 
 on:
   schedule:
-    - cron: "17 */2 * * *"
-  workflow_dispatch:
+    - cron: "17 */2 * * *"     # every 2 hours
+  workflow_dispatch:            # the "Run workflow" button in the Actions tab
+  push:                         # also runs right after you push this design, so you can see it work immediately
+    paths:
+      - "studio/**"
+      - ".github/workflows/archive-ledger.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: archive-ledger
+  cancel-in-progress: false
 
 jobs:
   ledger:
@@ -17,13 +25,22 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install fonttools
-      - name: Draw stats from live public data
+      - name: Draw the terminals from live GitHub data
         run: python studio/stats.py
         env:
           GH_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Show what was generated
+        run: cat assets/ledger/data.json
       - name: Commit if changed
         run: |
           git config user.name "archive-ledger"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/ledger assets/bloom
-          git diff --cached --quiet || (git commit -m "ledger: refresh stats" && git push)
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "ledger: refresh stats"
+            git pull --rebase
+            git push
+          fi

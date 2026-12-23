@@ -138,6 +138,24 @@ def exit_():
     t.out([("logout", DIM)], .3); t.out([("Connection to archive closed.", DIM)], 1.6); t.crt_off()
     t.finish(f"{OUT}/exit.svg", "Exit — terminal", "Thanks for visiting. See you in the next commit. Connection to archive closed.")
 
+
+def secret():
+    t = Term(title="vyom@archive: ~/.secrets", hold=10)
+    t.cmd("ls -a ~", .3)
+    t.out([(".  ..  ", DIM), (".bashrc  ", IVORY), (".secrets", EMBER, 1), ("  projects  stack", IVORY)], .5)
+    t.blank(); t.cmd("cat .secrets/README", .3)
+    t.out("You found the hidden session. Nice.", .3)
+    t.out([("There is no flag to capture. ", DIM), ("Just a small thank-you for reading this far.", IVORY)], .5)
+    t.blank(); t.cmd("sudo make me a sandwich", .5)
+    t.out([("vyom is not in the sudoers file. This incident will be reported.", EMBER)], .6)
+    t.blank(); t.cmd("fortune", .3)
+    for ln in wrap('"There are only two hard things in computer science: cache invalidation, naming things, and off-by-one errors."', MONO, 14, 96 * t.adv): t.out([(ln, CHAMP)], .25)
+    t.blank(); t.cmd('cowsay "ship it!"', .3)
+    for ln in [" __________", "< ship it! >", " ----------"]: t.out([(ln, CHAMP)], .12)
+    for ln in ['        \\   ^__^', '         \\  (oo)\\_______', '            (__)\\       )\\/\\', '                ||----w |', '                ||     ||']: t.out([(ln, IVORY)], .12)
+    t.prompt_only()
+    t.finish(f"{OUT}/secret.svg", "Hidden session — terminal", "A hidden easter-egg terminal: ls -a reveals a .secrets folder; sudo make me a sandwich is refused; a programming fortune and a cow saying ship it.")
+
 def buttons():
     for name, text, col, url in [("btn-github", "open github", MINT, ""), ("btn-linkedin", "open linkedin", CHAMP, "")]:
         W, H = 270, 58
@@ -146,4 +164,4 @@ def buttons():
         write(f"{OUT}/{name}.svg", f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img"><title>{text}</title><desc>{text}</desc>{b}</svg>')
 
 if __name__ == "__main__":
-    about(); aarogya(); attendx(); devconnect(); railways(); stack(); exit_(); buttons()
+    about(); secret(); aarogya(); attendx(); devconnect(); railways(); stack(); exit_(); buttons()
