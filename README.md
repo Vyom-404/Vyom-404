@@ -17,7 +17,7 @@
 <br/>
 
 <a name="about"></a>
-<img src="assets/term/about.svg" width="100%" alt="man vyom: student, builder and tinkerer. I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products. Education: Scaler School of Technology. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision."/>
+<img src="assets/term/about.svg" width="100%" alt="man vyom: student, builder and tinkerer. I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products. Education: BITS Pilani. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision."/>
 
 <a name="projects"></a>
 <img src="assets/term/rain1.svg" width="100%" alt="Session 02: projects"/>
