@@ -1,7 +1,7 @@
 <div align="center">
 
 <a name="top"></a>
-<img src="assets/term/hero.svg" width="100%" alt="Vyom Gupta. A terminal boots, logs in and opens a tmux dashboard: pixel-art VYOM logo, neofetch summary (Scaler School of Technology; backend, full-stack, AI/ML, computer vision), live language bars and a scrolling log of real GitHub contributions."/>
+<img src="assets/term/hero.svg" width="100%" alt="Vyom Gupta. A terminal boots, logs in and opens a tmux dashboard: pixel-art VYOM logo, neofetch summary (BITS Pilani; backend, full-stack, AI/ML, computer vision), live language bars and a scrolling log of real GitHub contributions."/>
 
 <sub><code>$ ./tour --start</code> &nbsp;press a key to jump:</sub>
 

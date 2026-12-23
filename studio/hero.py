@@ -50,7 +50,7 @@ def build(days, langs, nproj, when=None):
     t.cmd([("********", DIM)], .45, prompt=False, prefix=[("Password: ", IVORY)])
     t.out([(f"Last login: {when.strftime('%a %b %d %H:%M:%S')} UTC on tty1", DIM)], .4); t.blank()
     box = [("+" + "-" * 62 + "+", CHAMP)]
-    for ln in ["  Welcome to Vyom's archive.", "  Student at Scaler School of Technology.", "  Backend / Full-stack / AI-ML / Computer Vision."]:
+    for ln in ["  Welcome to Vyom's archive.", "  Student at BITS Pilani.", "  Backend / Full-stack / AI-ML / Computer Vision."]:
         box.append(("|" + ln.ljust(62) + "|", None))
     box.append(("+" + "-" * 62 + "+", CHAMP))
     for txt, col in box:
@@ -70,7 +70,7 @@ def build(days, langs, nproj, when=None):
         o += (f'<clipPath id="lclip"><rect x="0" y="0" width="0" height="800"><animate attributeName="width" values="0;0;{wpx+120:.0f};{wpx+120:.0f}" keyTimes="0;{f4((t0+.5)/D)};{f4((t0+1.4)/D)};1" dur="{D:.2f}s" repeatCount="indefinite"/></rect></clipPath>'
               f'<g clip-path="url(#lclip)"><g transform="translate({lx},{ly})"><use href="#lg" fill="url(#lgrad)"/>{glitch_layers(D, [D*.5, D*.68, D*.9])}</g></g>')
         info = [[("vyom", MINT, 1), ("@", DIM), ("archive", CHAMP, 1)], [("-" * 30, OBS4)],
-                [("school  ", CHAMP), ("Scaler School of Technology", IVORY)], [("focus   ", CHAMP), ("Backend, Full-stack", IVORY)],
+                [("school  ", CHAMP), ("BITS Pilani", IVORY)], [("focus   ", CHAMP), ("Backend, Full-stack", IVORY)],
                 [("        ", CHAMP), ("AI / ML, Computer Vision", IVORY)], [("langs   ", CHAMP), ("Java, JavaScript, Python, C++", IVORY)],
                 [("stack   ", CHAMP), ("Spring Boot, React, Node.js", IVORY)], [("ops     ", CHAMP), ("Docker, Kubernetes, Git", IVORY)], [("shell   ", CHAMP), ("curiosity", IVORY)]]
         iy = ly + hpx + 40
@@ -108,7 +108,7 @@ def build(days, langs, nproj, when=None):
     t.defs += f'<g id="lg">{wd}</g><linearGradient id="lgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CHAMP}"/><stop offset="1" stop-color="{EMBER}"/></linearGradient>'
     t.custom(dash, rows=0, t=tD); t.t = tD + 14; t.maxrow = 24
     return t.finish(f"{OUT}/hero.svg", "Vyom Gupta — terminal boot, login and tmux dashboard",
-        "A BIOS boot, a login prompt and a tmux dashboard: a pixel-art VYOM logo with a neofetch summary (Scaler School of Technology; backend, full-stack, AI/ML, computer vision), live language bars and a scrolling log of real GitHub contributions.")
+        "A BIOS boot, a login prompt and a tmux dashboard: a pixel-art VYOM logo with a neofetch summary (BITS Pilani; backend, full-stack, AI/ML, computer vision), live language bars and a scrolling log of real GitHub contributions.")
 
 def keys():
     items = [("1", "about"), ("2", "projects"), ("3", "stack"), ("4", "ledger"), ("5", "bloom"), ("6", "exit")]

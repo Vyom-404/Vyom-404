@@ -19,14 +19,14 @@ def about():
     sec("SYNOPSIS"); t.out([(ind, DIM), ("vyom", IVORY, 1), (" [", DIM), ("--backend", MINT), ("] [", DIM), ("--full-stack", MINT), ("] [", DIM), ("--ai-ml", MINT), ("] [", DIM), ("--computer-vision", MINT), ("]", DIM)], .2); t.blank()
     sec("DESCRIPTION")
     for ln in wrap("I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products.", MONO, 14, 88 * t.adv): t.out([(ind, DIM), (ln, IVORY)], .2)
-    t.blank(); sec("EDUCATION"); t.out([(ind, DIM), ("BITS Pilani.", IVORY)], .2); t.blank()
+    t.blank(); sec("EDUCATION"); t.out([(ind, DIM), ("BITS Pilani", IVORY)], .2); t.blank()
     sec("INTERESTS")
     for it in ["Software Engineering", "Full-stack Development", "Backend Engineering", "Artificial Intelligence and Machine Learning", "Computer Vision"]: t.out([(ind, DIM), ("* ", CHAMP), (it, IVORY)], .13)
     t.blank(); sec("SEE ALSO"); t.out([(ind, DIM), ("projects", MINT), ("(1), ", DIM), ("stack", MINT), ("(1), ", DIM), ("ledger", MINT), ("(1), ", DIM), ("bloom", MINT), ("(1)", DIM)], .3); t.blank()
     t.out([("Vyom Gupta".ljust(33) + "2026".center(34) + "VYOM(1)".rjust(33), DIM)], .3)
     def end(D, y0, t0, s): return f'<g opacity="0"><rect x="{s.x0}" y="{y0-s.size}" width="{6*s.adv}" height="{s.size+5}" fill="{IVORY}"/>{T("(END)", MONO_B, s.size, s.x0 + .5 * s.adv, y0, OBS)}<rect x="{s.x0+7*s.adv}" y="{y0-s.size*.95:.1f}" width="{s.adv*.85:.1f}" height="{s.size*1.15:.1f}" fill="{CHAMP}"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite"/></rect>{vis(D, t0)}</g>'
     t.custom(end, rows=1)
-    t.finish(f"{OUT}/about.svg", "About Vyom Gupta — man page", "man vyom. NAME: vyom, student, builder and tinkerer. DESCRIPTION: I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products. EDUCATION: BITS Pilani.. INTERESTS: software engineering, full-stack development, backend engineering, artificial intelligence and machine learning, computer vision.")
+    t.finish(f"{OUT}/about.svg", "About Vyom Gupta — man page", "man vyom. NAME: vyom, student, builder and tinkerer. DESCRIPTION: I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products. EDUCATION: BITS Pilani. INTERESTS: software engineering, full-stack development, backend engineering, artificial intelligence and machine learning, computer vision.")
 
 # ------------------------------------------------------------------ projects
 def _readme(t, title, desc):

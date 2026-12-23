@@ -10,7 +10,7 @@ def build(projects):
     r = f'''<div align="center">
 
 <a name="top"></a>
-{img(A+"/hero.svg", "Vyom Gupta. A terminal boots, logs in and opens a tmux dashboard: pixel-art VYOM logo, neofetch summary (Scaler School of Technology; backend, full-stack, AI/ML, computer vision), live language bars and a scrolling log of real GitHub contributions.")}
+{img(A+"/hero.svg", "Vyom Gupta. A terminal boots, logs in and opens a tmux dashboard: pixel-art VYOM logo, neofetch summary (BITS Pilani; backend, full-stack, AI/ML, computer vision), live language bars and a scrolling log of real GitHub contributions.")}
 
 <sub><code>$ ./tour --start</code> &nbsp;press a key to jump:</sub>
 
@@ -21,7 +21,7 @@ def build(projects):
 <br/>
 
 <a name="about"></a>
-{img(A+"/about.svg", "man vyom: student, builder and tinkerer. I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products. Education: Scaler School of Technology. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision.")}
+{img(A+"/about.svg", "man vyom: student, builder and tinkerer. I enjoy exploring how things work, experimenting with new technologies and turning ambitious ideas into working products. Education: BITS Pilani. Interests: software engineering, full-stack development, backend engineering, AI and machine learning, computer vision.")}
 
 <a name="projects"></a>
 {img(A+"/rain1.svg", "Session 02: projects")}
