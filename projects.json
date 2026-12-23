@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Aarogya Key",
+    "slug": "aarogya-key",
+    "description": "Privacy-preserving healthcare data protection: anonymization, pseudonymization and protection against re-identification.",
+    "tags": ["Anonymization", "Pseudonymization", "Re-identification"],
+    "demo": "redact"
+  },
+  {
+    "name": "AttendX",
+    "slug": "attendx",
+    "description": "A hostel attendance application with college authentication, Wi-Fi verification, geofencing and face-based identity verification.",
+    "tags": ["College auth", "Wi-Fi", "Geofencing", "Face verification"],
+    "demo": "verify"
+  },
+  {
+    "name": "Indian Railways AI",
+    "slug": "indian-railways-ai",
+    "description": "An exploration into intelligent train tracking, inspired by flight tracking platforms.",
+    "tags": ["Exploration", "Train tracking"],
+    "demo": "track"
+  }
+]

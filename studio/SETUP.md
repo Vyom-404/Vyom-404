@@ -1,16 +1,35 @@
-# Making the auto-refresh work
+# Setup: first push, auto-refresh, adding projects
 
-The live panels (contribution heatmap, languages, streak, bloom) are redrawn by a GitHub Action.
-It runs **every 2 hours**, on the **Run workflow** button, and **right after you push** changes to `studio/`.
+## 1. First push (your profile repo `Vyom-404/Vyom-404` is empty)
+Unzip, open a terminal in the `Vyom-404` folder and run:
 
-## Checklist
-1. **The workflow file must exist in your repo at exactly** `.github/workflows/archive-ledger.yml`.
-   `.github` is a *hidden* folder: dragging files in Finder/Explorer often skips it. Either
-   - push from the unzipped folder with git (`git add -A && git commit && git push`), or
-   - on github.com: **Add file -> Create new file**, type `.github/workflows/archive-ledger.yml` as the name, paste the contents of `studio/archive-ledger.yml`, commit.
-2. **Settings -> Actions -> General**: Actions must be allowed, and *Workflow permissions* should be **Read and write permissions**.
-3. Open the **Actions** tab. After a push you should see "Refresh the ledger and regrow the bloom" running; green tick = working.
-   If you don't see it, step 1 is the problem. If it is red, open the run and read the error.
-4. Scheduled runs happen on the default branch only. GitHub can delay them a few minutes.
+    git remote set-url origin https://github.com/Vyom-404/Vyom-404.git
+    git branch -M main
+    git push -u origin main          # add --force only if GitHub's repo already has a README you want to overwrite
 
-The terminal windows print the refresh date, so you can always see how fresh the data is.
+Using git matters: the workflow lives in the hidden folder `.github/`, which drag-and-drop uploads often skip.
+(No git? On github.com use **Add file -> Create new file**, name it `.github/workflows/archive-ledger.yml`
+and paste the contents of `studio/archive-ledger.yml`. Then upload everything else.)
+
+## 2. Turn on the refresh (one-time checks)
+- **Settings -> Actions -> General**: allow actions, and set *Workflow permissions* to **Read and write permissions**.
+- Open the **Actions** tab. "Rebuild the archive" starts by itself right after your push. A green tick means it works.
+  It then runs every 2 hours, plus whenever you press **Run workflow**.
+- If it is red, open the run and read the error; if the tab is empty, the `.github` folder did not upload (see step 1).
+
+The terminals print the refresh date, and `assets/ledger/data.json` records the last rebuild.
+
+## 3. Add a project yourself
+Edit `projects.json` on github.com (pencil icon) and add an entry:
+
+    {
+      "name": "My New Project",
+      "slug": "my-new-project",
+      "description": "One or two sentences.",
+      "tags": ["Java", "Docker"],
+      "status": "in progress",
+      "repo": "https://github.com/Vyom-404/my-new-project"
+    }
+
+Commit it. The Action rebuilds the page within about a minute and a new terminal window appears under "projects".
+`status` and `repo` are optional. The `demo` field (`redact`, `verify`, `track`) is only for the three built-in demos.

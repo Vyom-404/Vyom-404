@@ -21,7 +21,7 @@ def build(days):
         r = c * math.sqrt(i); th = math.radians(i * ang); x, y = r * math.cos(th), r * math.sin(th)
         d = last[i % 30]; act = d[2] > 0; s_ = 1 + 2.4 * (i / N) + (1.3 if act else 0)
         groups[i * bands // (N + 1)].append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{s_:.1f}" fill="{LEVELS[d[1]] if act else DIM}" opacity="{1 if act else .45}"/>')
-    t = Term(title="vyom@archive: ~/bloom", hold=9, min_h=480)
+    t = Term(tab="bloom", path="~/bloom", hold=9, min_h=490)
     t.cmd("./bloom --grow --window 30d", .4)
     rows = [("specimen", f"No. {n:04d}", CHAMP), ("name", f"{genus} {epithet}", CHAMP), ("collected", now.strftime("%Y-%m-%d %H:%M UTC"), IVORY), ("habitat", "public contribution calendar", IVORY),
             ("window", "last 30 days", IVORY), ("active days", f"{active} of 30", MINT), ("commits", str(commits), MINT), ("spiral drift", f"{ang:.2f} deg", IVORY), ("seeds", str(N), IVORY)]

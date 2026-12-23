@@ -33,7 +33,7 @@ def text_path(s, fname, size, x=0, y=0, ls=0, anchor="start"):
     out = []; cx = x
     for ch in s:
         g = cmap.get(ord(ch)) or cmap.get(ord("?"))
-        pen = SVGPathPen(gs, ntos=lambda v: f"{v:.1f}")
+        pen = SVGPathPen(gs, ntos=lambda v: (f"{v:.1f}".rstrip("0").rstrip(".") or "0"))
         gs[g].draw(TransformPen(pen, (sc, 0, 0, -sc, cx, y)))
         d = pen.getCommands()
         if d: out.append(d)

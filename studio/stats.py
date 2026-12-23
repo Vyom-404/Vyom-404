@@ -108,7 +108,7 @@ def streaks(days):
 LEVELS = [OBS3, "#23524B", "#4FA58F", CHAMP, EMBER]
 
 def draw_heatmap(days, total, cur, longest, active):
-    t = Term(title="vyom@archive: ~/ledger", hold=9)
+    t = Term(tab="ledger", path="~/ledger", hold=9)
     t.cmd("./ledger --live --since 1y", .3)
     t.out([("source   ", DIM), (f"github.com/{USER}", IVORY), ("  (public contributions only)", DIM)], .2)
     t.out([("refresh  ", DIM), (dt.date.today().isoformat(), IVORY), ("  (re-run automatically every couple of hours)", DIM)], .2)
@@ -131,7 +131,7 @@ def draw_heatmap(days, total, cur, longest, active):
     t.finish(f"{OUT}/contributions.svg", "Contribution ledger — terminal", f"{total} public contributions in the last year, drawn as a calendar heatmap. Current streak {cur} days, longest {longest}, {active} active days.")
 
 def draw_langs(langs, nrepos):
-    t = Term(title="vyom@archive: ~/langs", w=490, hold=9)
+    t = Term(tab="langs", path="~/langs", w=490, hold=9, tabs=["langs"])
     t.cmd("./langs --by-repo", .3); t.out([("primary language, public non-fork repos", DIM)], .3)
     tot = sum(langs.values()); items = langs.most_common(7)
     cols = [MINT, CHAMP, EMBER, IVORY, "#4FA58F", DIM, "#9AA3B8"]
@@ -147,7 +147,7 @@ def draw_langs(langs, nrepos):
     t.finish(f"{OUT}/languages.svg", "Language distribution — terminal", "Primary language of each public, non-forked repository: " + ", ".join(f"{n} {c}" for n, c in langs.most_common()))
 
 def draw_streak(days, cur, longest, active, lastday):
-    t = Term(title="vyom@archive: ~/streak", w=490, hold=9)
+    t = Term(tab="streak", path="~/streak", w=490, hold=9, tabs=["streak"])
     t.cmd("./streak --last 30d", .3)
     t.out([("current  ", DIM), (f"{cur} days", MINT, 1)], .2); t.out([("longest  ", DIM), (f"{longest} days", CHAMP, 1), (" (12 months)", DIM)], .2); t.out([("active   ", DIM), (f"{active} days", IVORY, 1), (" (12 months)", DIM)], .4)
     last = days[-30:]; mx = max([d[2] for d in last] + [1])
@@ -163,13 +163,3 @@ def draw_streak(days, cur, longest, active, lastday):
     t.finish(f"{OUT}/streak.svg", "Contribution streak — terminal", f"Current streak {cur} days; longest in the last 12 months {longest} days; {active} active days in the last year.")
 
 OUT = os.path.join(HERE, "..", "assets", "ledger")
-if __name__ == "__main__":
-    try:
-        days, total, langs, n = fetch_all(); cur, longest, active, lastday = streaks(days)
-    except Exception as e:
-        print("could not refresh stats:", e, file=sys.stderr); sys.exit(1)
-    draw_heatmap(days, total, cur, longest, active); draw_langs(langs, n); draw_streak(days, cur, longest, active, lastday)
-    import specimen; specimen.build(days)
-    json.dump({"user": USER, "generated": dt.date.today().isoformat(), "contributions_last_year": total, "current_streak": cur, "longest_streak_in_window": longest,
-               "active_days": active, "languages_by_repo": dict(langs), "public_repos_counted": n}, open(os.path.join(OUT, "data.json"), "w"), indent=1)
-    print(json.load(open(os.path.join(OUT, "data.json"))))

@@ -1,23 +1,24 @@
-name: Refresh the ledger and regrow the bloom
+name: Rebuild the archive
 
 on:
   schedule:
-    - cron: "17 */2 * * *"     # every 2 hours
-  workflow_dispatch:            # the "Run workflow" button in the Actions tab
-  push:                         # also runs right after you push this design, so you can see it work immediately
+    - cron: "17 */2 * * *"       # every 2 hours: fresh GitHub data, new bloom
+  workflow_dispatch:              # the "Run workflow" button in the Actions tab
+  push:                           # runs right after you push, and whenever you edit projects.json
     paths:
       - "studio/**"
+      - "projects.json"
       - ".github/workflows/archive-ledger.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: archive-ledger
+  group: archive-rebuild
   cancel-in-progress: false
 
 jobs:
-  ledger:
+  rebuild:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,22 +26,20 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install fonttools
-      - name: Draw the terminals from live GitHub data
-        run: python studio/stats.py
+      - name: Rebuild everything from live GitHub data + projects.json
+        run: python studio/build_all.py
         env:
           GH_USER: ${{ github.repository_owner }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Show what was generated
-        run: cat assets/ledger/data.json
       - name: Commit if changed
         run: |
-          git config user.name "archive-ledger"
+          git config user.name "archive-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/ledger assets/bloom
+          git add assets README.md
           if git diff --cached --quiet; then
             echo "nothing to commit"
           else
-            git commit -m "ledger: refresh stats"
+            git commit -m "archive: rebuild $(date -u +'%Y-%m-%d %H:%M') UTC"
             git pull --rebase
             git push
           fi

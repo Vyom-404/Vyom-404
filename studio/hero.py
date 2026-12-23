@@ -1,55 +1,114 @@
-import os, random
+import os, random, datetime as dt
 from kit import *
 from term import *
 OUT = os.path.join(HERE, "..", "assets", "term")
+TOOLS = ["Java", "JavaScript", "Python", "C++", "HTML", "CSS", "React", "Spring Boot", "Node.js", "Express", "GSAP", "MongoDB", "PostgreSQL", "MySQL", "Docker", "Kubernetes", "Git", "GitHub"]
 
 def glitch_layers(D, bursts, uid="lg"):
-    """two offset colour layers that flash for a few frames at each burst"""
     kt, ve, vm, vo = [0.0], ["0 0"], ["0 0"], ["0"]
     steps = [((-6, 1), (5, -1)), ((5, -2), (-4, 2)), ((-3, 0), (3, 0)), ((0, 0), (0, 0))]
     for b in bursts:
         for k, (e, m) in enumerate(steps):
-            kt.append((b + k * .07) / D); ve.append(f"{e[0]} {e[1]}"); vm.append(f"{m[0]} {m[1]}"); vo.append(".85" if k < 3 else "0")
+            kt.append(min((b + k * .07) / D, .999)); ve.append(f"{e[0]} {e[1]}"); vm.append(f"{m[0]} {m[1]}"); vo.append(".85" if k < 3 else "0")
     kt.append(1.0); ve.append("0 0"); vm.append("0 0"); vo.append("0")
     ks = ";".join(f"{k:.4f}" for k in kt)
     mk = lambda col, vv: (f'<use href="#{uid}" fill="{col}" opacity="0"><animateTransform attributeName="transform" type="translate" values="{";".join(vv)}" keyTimes="{ks}" calcMode="discrete" dur="{D:.2f}s" repeatCount="indefinite"/>'
                           f'<animate attributeName="opacity" values="{";".join(vo)}" keyTimes="{ks}" calcMode="discrete" dur="{D:.2f}s" repeatCount="indefinite"/></use>')
     return mk(EMBER, ve) + mk(MINT, vm)
 
-def hero():
-    t = Term(title="vyom@archive: ~ — boot", hold=9.0, min_h=620)
-    t.out([("[  ", DIM), ("OK", MINT, 1), ("  ] ", DIM), ("Mounting /dev/vyom ........................ done", IVORY)], .32)
-    t.out([("[  ", DIM), ("OK", MINT, 1), ("  ] ", DIM), ("Loading interests: backend, full-stack, ai/ml, vision", IVORY)], .32)
-    t.out([("[  ", DIM), ("OK", MINT, 1), ("  ] ", DIM), ("Starting creativity.service", IVORY)], .5)
-    t.blank(); t.cmd("neofetch", .5)
-    CELL = 22; wd, wpx, hpx = pixel_word("VYOM", CELL)
-    info = [[("vyom", MINT, 1), ("@", DIM), ("archive", CHAMP, 1)], [("-" * 36, OBS4)],
-            [("school  ", CHAMP), ("Scaler School of Technology", IVORY)], [("focus   ", CHAMP), ("Backend, Full-stack", IVORY)],
-            [("        ", CHAMP), ("AI / ML, Computer Vision", IVORY)], [("langs   ", CHAMP), ("Java, JavaScript, Python", IVORY)],
-            [("stack   ", CHAMP), ("Spring Boot, React, Node.js", IVORY)], [("data    ", CHAMP), ("PostgreSQL, MySQL, MongoDB", IVORY)],
-            [("shell   ", CHAMP), ("curiosity", IVORY)]]
-    t0_logo = t.t
-    def logo(D, y0, t0, s):
-        top = y0 - s.lh + 14; ix = s.x0 + 2
-        out = (f'<g clip-path="url(#lclip)"><g transform="translate({ix},{top})"><use href="#lg" fill="url(#lgrad)"/>'
-               + f'<g>{glitch_layers(D, [D*.40, D*.62, D*.84])}</g></g></g>')
-        for i, runs in enumerate(info):
-            out += f'<g opacity="0">{s._runs(runs, s.x0 + wpx + 56, y0 + i * s.lh)}{vis(D, t0 + 1.0 + i * .2)}</g>'
-        sx = s.x0 + wpx + 56
-        for k, col in enumerate([IVORY, CHAMP, MINT, EMBER, DIM, OBS4]):
-            out += f'<rect x="{sx + k*26}" y="{y0 + len(info)*s.lh - 8}" width="22" height="22" rx="4" fill="{col}" opacity="0">{vis(D, t0 + 1.0 + len(info)*.2 + k*.06)}</rect>'
-        return out
-    t.defs = (f'<g id="lg">{wd}</g><linearGradient id="lgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CHAMP}"/><stop offset="1" stop-color="{EMBER}"/></linearGradient>')
-    # clip reveal for the logo (left -> right scan)
-    def clipdef(D, t0):
-        return (f'<clipPath id="lclip"><rect x="0" y="0" width="0" height="700"><animate attributeName="width" values="0;0;{wpx+80:.0f};{wpx+80:.0f}" keyTimes="0;{t0/D:.4f};{(t0+.9)/D:.4f};1" dur="{D:.2f}s" repeatCount="indefinite"/></rect></clipPath>')
-    t.custom(logo, rows=10); t.wait(3.3)
-    t.cmd("./tour --start", .4)
-    t.out([("Welcome to Vyom's archive. ", IVORY), ("Press a key below", CHAMP), (", or just keep scrolling.", IVORY)], .3)
-    t.prompt_only()
-    D = t.t + t.hold
-    t.defs += clipdef(D, t0_logo)
-    t.finish(f"{OUT}/hero.svg", "Vyom Gupta — terminal boot sequence", "A terminal boots up, prints a pixel-art VYOM logo and a neofetch-style summary: Vyom Gupta, Scaler School of Technology, focus on backend, full-stack, AI/ML and computer vision.")
+def pane(x, y, w, h, title, D, t_on):
+    tw = text_width(title, MONO_M, 11.5, .6) + 22
+    return (f'<g opacity="0"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{OBS2}" fill-opacity=".55" stroke="{OBS4}" stroke-width="1.4"/>'
+            f'<rect x="{x+16}" y="{y-9}" width="{tw:.0f}" height="18" rx="9" fill="{OBS}" stroke="{CHAMP}" stroke-opacity=".7"/>' + T(title, MONO_M, 11.5, x + 27, y + 4, CHAMP, .6) + vis(D, t_on) + '</g>')
+
+def build(days, langs, nproj, when=None):
+    when = when or dt.datetime.now(dt.timezone.utc)
+    H = 706
+    t = Term(title="vyom@archive: boot", tab=None, path="tmux: vyom", hold=12, min_h=H, speed=.05)
+    # ------------------------------------------------ phase 1: BIOS POST
+    t.out([("VYOM BIOS v2.6", CHAMP, 1), ("    (C) Archive Systems, all curiosity reserved", DIM)], .25)
+    t.blank()
+    t.out([("CPU       ", DIM), ("curiosity-core x8 @ 4.20 GHz", IVORY)], .2)
+    def mem(D, y0, t0, s):
+        o = f'<g opacity="0">{T("Memory    ", MONO, s.size, s.x0, y0, DIM)}{vis(D, t0)}</g>'
+        bx = s.x0 + 10 * s.adv
+        o += f'<rect x="{bx}" y="{y0-10}" width="220" height="10" rx="3" fill="{OBS3}" opacity="0">{vis(D, t0)}</rect><rect x="{bx}" y="{y0-10}" width="0" height="10" rx="3" fill="{MINT}"><animate attributeName="width" values="0;0;220;220" keyTimes="0;{f4(t0/D)};{f4((t0+1.3)/D)};1" dur="{D:.2f}s" repeatCount="indefinite"/></rect>'
+        for k, pct in enumerate(["0%", "25%", "50%", "75%", "100%"]):
+            a = t0 + k * .32; b = t0 + (k + 1) * .32 if k < 4 else None
+            o += f'<g opacity="0">{T(pct.rjust(4), MONO_M, s.size, bx + 236, y0, CHAMP)}{vis(D, a, b)}</g>'
+        o += f'<g opacity="0">{T("65536K OK", MONO_B, s.size, bx + 236 + 6 * s.adv, y0, MINT)}{vis(D, t0 + 1.5)}</g>'
+        return o
+    t.custom(mem, rows=1); t.wait(1.7)
+    t.out([("Storage   ", DIM), ("/dev/vyom ........ ", IVORY), ("OK", MINT, 1)], .25)
+    t.blank(); t.out([("Detecting devices ...", DIM)], .3)
+    for d_ in ["keyboard", "editor", "terminal", "coffee"]: t.out([("  [ ", DIM), ("found", MINT), (" ] ", DIM), (d_, IVORY)], .28)
+    t.blank(); t.out([("Booting from /dev/vyom ...", CHAMP)], .9)
+    # ------------------------------------------------ phase 2: login + motd
+    t.clear(.5)
+    t.out([("Vyom GNU/Linux 6.1  (tty1)", DIM)], .3); t.blank()
+    t.cmd([("vyom", MINT)], .35, prompt=False, prefix=[("archive login: ", IVORY)])
+    t.cmd([("********", DIM)], .45, prompt=False, prefix=[("Password: ", IVORY)])
+    t.out([(f"Last login: {when.strftime('%a %b %d %H:%M:%S')} UTC on tty1", DIM)], .4); t.blank()
+    box = [("+" + "-" * 62 + "+", CHAMP)]
+    for ln in ["  Welcome to Vyom's archive.", "  Student at Scaler School of Technology.", "  Backend / Full-stack / AI-ML / Computer Vision."]:
+        box.append(("|" + ln.ljust(62) + "|", None))
+    box.append(("+" + "-" * 62 + "+", CHAMP))
+    for txt, col in box:
+        if col: t.out([(txt, col)], .14)
+        else: t.out([("|", CHAMP), (txt[1:-1], IVORY), ("|", CHAMP)], .14)
+    t.blank(); t.cmd("tmux new -s vyom", .7)
+    # ------------------------------------------------ phase 3: tmux dashboard
+    t.clear(.5); tD = t.t
+    CELL = 15; wd, wpx, hpx = pixel_word("VYOM", CELL)
+    last = days[-28:]; items = langs.most_common(6); mx = max([c for _, c in items] + [1]); tot = sum(langs.values()) or 1
+    top, bot = BAR + 16, H - STATUS - 14; LW = 470
+    def dash(D, y0, t0, s):
+        o = ""
+        # ---- left pane: neofetch
+        o += pane(20, top, LW, bot - top, "neofetch", D, t0)
+        lx, ly = 20 + 28, top + 40
+        o += (f'<clipPath id="lclip"><rect x="0" y="0" width="0" height="800"><animate attributeName="width" values="0;0;{wpx+120:.0f};{wpx+120:.0f}" keyTimes="0;{f4((t0+.5)/D)};{f4((t0+1.4)/D)};1" dur="{D:.2f}s" repeatCount="indefinite"/></rect></clipPath>'
+              f'<g clip-path="url(#lclip)"><g transform="translate({lx},{ly})"><use href="#lg" fill="url(#lgrad)"/>{glitch_layers(D, [D*.5, D*.68, D*.9])}</g></g>')
+        info = [[("vyom", MINT, 1), ("@", DIM), ("archive", CHAMP, 1)], [("-" * 30, OBS4)],
+                [("school  ", CHAMP), ("Scaler School of Technology", IVORY)], [("focus   ", CHAMP), ("Backend, Full-stack", IVORY)],
+                [("        ", CHAMP), ("AI / ML, Computer Vision", IVORY)], [("langs   ", CHAMP), ("Java, JavaScript, Python, C++", IVORY)],
+                [("stack   ", CHAMP), ("Spring Boot, React, Node.js", IVORY)], [("ops     ", CHAMP), ("Docker, Kubernetes, Git", IVORY)], [("shell   ", CHAMP), ("curiosity", IVORY)]]
+        iy = ly + hpx + 40
+        for i, runs in enumerate(info): o += f'<g opacity="0">{s._runs(runs, 20 + 28, iy + i * s.lh)}{vis(D, t0 + 1.2 + i * .12)}</g>'
+        sy = iy + len(info) * s.lh - 6
+        for k, col in enumerate([IVORY, CHAMP, MINT, EMBER, DIM, OBS4]): o += f'<rect x="{48+k*26}" y="{sy}" width="22" height="22" rx="4" fill="{col}" opacity="0">{vis(D, t0 + 2.4 + k * .06)}</rect>'
+        ty = sy + 56
+        o += f'<g opacity="0">{T("$ ls ~/stack", MONO, 13, 48, ty - 16, DIM)}{vis(D, t0 + 2.8)}</g>'
+        for k, tl in enumerate(TOOLS): o += f'<g opacity="0">{icon(tl, 48 + 12 + k * 24.5, ty + 8, 19, IVORY)}{vis(D, t0 + 3.0 + k * .07)}</g>'
+        o += f'<g opacity="0">{T(f"{len(TOOLS)} tools  /  {nproj} projects  /  1 curious human", MONO, 12, 48, bot - 22, DIM)}{vis(D, t0 + 4.4)}</g>'
+        # ---- right top: htop-style language bars (real data, bars breathe)
+        rx, rw = 20 + LW + 12, 1000 - 40 - LW - 12; rh = 262
+        o += pane(rx, top, rw, rh, "htop - languages (live)", D, t0 + .4)
+        for i, (nm, c) in enumerate(items):
+            y = top + 56 + i * 30; w = 250 * c / mx; ta = t0 + 1.0 + i * .2; col = [MINT, CHAMP, EMBER, IVORY, "#4FA58F", DIM][i % 6]
+            o += f'<g opacity="0">{T(nm.lower().ljust(11), MONO, 13, rx + 22, y, IVORY)}{T(f"{100*c/tot:>3.0f}%", MONO_M, 13, rx + rw - 22, y, col, 0, "end")}{vis(D, ta)}</g>'
+            o += f'<rect x="{rx+130}" y="{y-11}" width="250" height="11" rx="3" fill="{OBS3}" opacity="0">{vis(D, ta)}</rect>'
+            o += (f'<rect x="{rx+130}" y="{y-11}" width="0" height="11" rx="3" fill="{col}"><animate attributeName="width" values="0;0;{w:.0f};{w*.93:.0f};{w*1.04:.0f};{w:.0f}" keyTimes="0;{f4(ta/D)};{f4((ta+.6)/D)};{f4((ta+2)/D)};{f4((ta+4)/D)};1" dur="{D:.2f}s" repeatCount="indefinite"/></rect>')
+        # ---- right bottom: tail -f ledger.log (real days, scrolling)
+        by = top + rh + 12; bh = bot - by
+        o += pane(rx, by, rw, bh, "tail -f ledger.log", D, t0 + .7)
+        LH = 21; lines = ""
+        seq = list(last) + list(last[:14])
+        for blk in range(1):
+            for i, (d, lvl, n) in enumerate(seq):
+                y = i * LH + LH
+                col = [DIM, "#4FA58F", MINT, CHAMP, EMBER][lvl]
+                rr = [(d + "  ", DIM)]
+                rr += [(f"+{n:<3}", col, 1), (" contributions  ", IVORY), ("#" * min(n, 14), col)] if n else [(" .   ", OBS4), ("no activity", OBS4)]
+                lines += s._runs(rr, 0, y)
+        cy0, ch = by + 34, bh - 48; total = len(last) * LH
+        o += (f'<clipPath id="tailclip"><rect x="{rx+8}" y="{cy0}" width="{rw-16}" height="{ch}"/></clipPath><g clip-path="url(#tailclip)" opacity="0">{vis(D, t0 + 1.2)}'
+              f'<g transform="translate({rx+22},{cy0})"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -{total}" dur="{len(last)*.8:.0f}s" repeatCount="indefinite"/>{lines}</g></g></g>')
+        return o
+    t.defs += f'<g id="lg">{wd}</g><linearGradient id="lgrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CHAMP}"/><stop offset="1" stop-color="{EMBER}"/></linearGradient>'
+    t.custom(dash, rows=0, t=tD); t.t = tD + 14; t.maxrow = 24
+    return t.finish(f"{OUT}/hero.svg", "Vyom Gupta — terminal boot, login and tmux dashboard",
+        "A BIOS boot, a login prompt and a tmux dashboard: a pixel-art VYOM logo with a neofetch summary (Scaler School of Technology; backend, full-stack, AI/ML, computer vision), live language bars and a scrolling log of real GitHub contributions.")
 
 def keys():
     items = [("1", "about"), ("2", "projects"), ("3", "stack"), ("4", "ledger"), ("5", "bloom"), ("6", "exit")]
@@ -73,5 +132,10 @@ def rain(name, label_text, seed, cols=42):
          f'<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{OBS}"/>{body}<rect width="{W}" height="{H}" fill="url(#f)"/></g><rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="none" stroke="{CHAMP}" stroke-opacity=".22"/></svg>')
     write(f"{OUT}/{name}.svg", s)
 
+def rains():
+    for i, (n, l) in enumerate([("rain1", "session 02 / projects"), ("rain2", "session 03 / stack"), ("rain3", "session 04 / ledger"), ("rain4", "session 05 / bloom"), ("rain5", "session 06 / exit"), ("rain6", "hidden session")], 1): rain(n, l, i)
+
 if __name__ == "__main__":
-    hero(); keys(); rain("rain1", "session 02 / projects", 1); rain("rain2", "session 03 / stack", 2); rain("rain3", "session 04 / ledger", 3); rain("rain4", "session 05 / bloom", 4); rain("rain5", "session 06 / exit", 5); rain("rain6", "hidden session", 6)
+    import stats, collections
+    d = [(f"2026-12-{i:02d}", i % 5, (i % 5) * 2) for i in range(1, 30)]
+    build(d * 2, collections.Counter({"Java": 3, "JavaScript": 6, "Python": 2, "CSS": 2, "HTML": 2, "C": 1}), 3)
