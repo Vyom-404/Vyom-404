@@ -12,8 +12,6 @@
 <a href="#bloom"><img src="assets/term/key5.svg" width="126" alt="Key 5: bloom"/></a>
 <a href="#exit"><img src="assets/term/key6.svg" width="126" alt="Key 6: exit"/></a>
 
-<sub>psst: there may be more between the bloom and the exit.</sub>
-
 <br/>
 
 <a name="about"></a>
