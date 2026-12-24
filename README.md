@@ -12,11 +12,7 @@
 <a href="#bloom"><img src="assets/term/key5.svg" width="126" alt="Key 5: bloom"/></a>
 <a href="#exit"><img src="assets/term/key6.svg" width="126" alt="Key 6: exit"/></a>
 
-<sub>psst: one session is not in the menu.</sub>
-
-**Extras:** Matrix-rain dividers, plus a hidden session between Session 05 (bloom) and Session 06 (exit). It is not in the keycap menu; the small “psst” line is the only hint.
-
-**Extra craziness:** `ls -a` reveals a `.secrets` folder. The session refuses `sudo make me a sandwich` and `rm -rf /`, then shares a programming fortune and a cow saying “ship it!”
+<sub>psst: there may be more between the bloom and the exit.</sub>
 
 <br/>
 
